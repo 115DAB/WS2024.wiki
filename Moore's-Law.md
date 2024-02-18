@@ -5,7 +5,8 @@ _Group 7: Haoyu Zhang, William Shih, Trevor Cai_
 ### What is Moore's Law?
 The creation of the transistor at Bell Labs in 1947, sparked a technological revolution, offering a compact alternative to vacuum tubes. Since that groundbreaking moment, the evolution of transistors has been propelled by relentless research and experimentation. This quest for improvement, driven by the constant pursuit of reducing dimensions and enhancing performance, eventually led to the formulation of Moore's Law, a concept that predicted the continuous doubling of transistor density every two years. 
 
-![rsta20190061f02](https://github.com/115DAB/WS2024/assets/160424232/3733737c-bac5-4cde-a2a5-5e3b514c0dd6)
+![rsta20190061f02](https://github.com/115DAB/WS2024/assets/160424232/3733737c-bac5-4cde-a2a5-5e3b514c0dd6) <br>
+<p align="center"> Figure 1: Performance Gains since the baseline of when Moore's Law began </p>
 
 ## Historical Background
 ### Size Improvements
@@ -23,9 +24,16 @@ The future trajectory of Moore’s Law is no longer focused on miniaturizing tra
 
 ### Hardware Streamlining and Locality 
 Processing speeds have increased dramatically faster than data transfer speeds resulting in large latency when data must go through the memory hierarchy. With advancements in artificial intelligence, new algorithms are emerging which consist of far less data movement and more heavy arithmetic density which takes advantage of the quick processing speeds and limits the latency that we typically experience when pulling data from either memory or hard drives.
-Despite our quick processing speeds, research is still being conducted on how to improve our hardware for even greater performance. Software bloat has been growing as more and more users tend to program with abstract programming languages such as Python resulting in large inefficiencies compared to lower level programming languages such as C and Java. Additional research has also been done in hardware streamlining which involves better parallelism and locality. Two dominant strategies being implemented for this is processor simplification and domain specialization ultimately leading to modularity. Ultimately by maximizing processing power and locality, we can significantly improve the performance of our devices.
+Despite our quick processing speeds, research is still being conducted on how to improve our hardware for even greater performance. Software bloat has been growing as more and more users tend to program with abstract programming languages such as Python resulting in large inefficiencies compared to lower level programming languages such as C and Java. 
+
+<p align="center"> <img width="521" alt="image" src="https://github.com/115DAB/WS2024/assets/160424232/ed665690-413f-4489-92e3-5ea489ce9d1d"> </p> <br>
+<p align="center"> Table 1: Computational Time for multiplying two 4096x4096 matrices </p>
+
+
+Additional research has also been done in hardware streamlining which involves better parallelism and locality. Two dominant strategies being implemented for this is processor simplification and domain specialization ultimately leading to modularity. Ultimately by maximizing processing power and locality, we can significantly improve the performance of our devices.
 
 ![rsta20190061f04](https://github.com/115DAB/WS2024/assets/160424232/287a0be6-dc07-4dc3-bfff-bd617849e061)
+<p align="center"> Figure 2: Hardware Specialization Trejectory </p>
 
 ### Energy Consumption Improvements
 Another area of improvement is energy consumption. As transistors get smaller and smaller, its energy consumption decreases but the wiring resistive losses have remained relatively constant. Now these resistive losses are larger than what transistors we must search for new means of data transfer, namely photonics. There are a few reasons why photonics are so appealing as to be the new age solution to our moore’s law wall. Firstly, research has shown that optical computing is capable of five times more bandwidth and as well as significant energy efficiency as opposed to traditional wiring. Additionally, the bandwidth density that photonics allows for is well matched to the pin density that copper pillar or solder microbump allows for making this an amazing way to integrate this technology into the current systems we see. However, serious consideration of photonics as a replacement or integration will shift the focus to other limiting factors that will bottleneck the improvement and advantages brought by this such as bandwidth density rather than bandwidth itself, reduced latency, and performance consistency. It should also be noted that a wider integration of this technology will require more than just a one to one replacement of existing links and switches, but a higher system level view of how to change and integrate. 
