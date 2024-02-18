@@ -4,7 +4,7 @@ _Group 9: Christopher Jayadi, David Feng_
 ## Introduction
 Knowledge today is accessible from no further than the nearest device, but have you ever wondered how your devices manage to access information online so effortlessly? We often take this for granted but it’s incredible how we’ve engineered communications with the capability to transmit vast amounts of data across vast distances without any loss of information. A modulation scheme, or the method we use to organize data for transmission, is one key factor in our ability to transmit information.
 
-![](https://content.cdntwrk.com/files/aHViPTg1NDMzJmNtZD1pdGVtZWRpdG9yaW1hZ2UmZmlsZW5hbWU9aXRlbWVkaXRvcmltYWdlXzY0Y2M5OTA3ZThlZjkuanBnJnZlcnNpb249MDAwMCZzaWc9YTVjMTJiYjZhZjg1ODdkOGZjZjM1NGVkNmYwZjFjZjI%253D)
+![](https://assets.rbl.ms/34160041/origin.jpg)
 
 ## Background on Bits and Symbols
 Before diving into the various types of modulation schemes, it is important to first understand how data is stored on devices. Information is encoded in bits, with each bit’s value stored as a 0 or 1. The more bits sent, the more information available. In communications, m bits are typically organized into 2m symbols, with each symbol represented by a waveform. In an ideal world, sending information is errorless and instantaneous, but in reality, signal interference comes into play and messes with the electromagnetic waves that carry the information over time. This is where the need for modulation schemes comes in. By assigning a symbol to different waveforms, we can increase bitrate by a factor of m to send more information without increasing the frequency of the waveforms, which can be costly and is often regulated.
