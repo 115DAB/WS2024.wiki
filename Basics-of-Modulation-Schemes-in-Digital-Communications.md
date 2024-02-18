@@ -53,4 +53,6 @@ When looking at the overall implementation of a communications system, modulatio
 
 [4] Mathuranathan, “QAM modulation: simulate in MATLAB & Python,” GaussianWaves, [Online]. Available: https://www.gaussianwaves.com/2012/10/qam-modulation-simulation-matlab-python/. 
 
-[5] S. Jena, “Difference between Analog and Digital Communication,” GeeksForGeeks, [Online]. Available: https://www.geeksforgeeks.org/difference-between-analog-communication-and-digital-communication/. 
+[5] S. Jena, “Difference between Analog and Digital Communication,” GeeksForGeeks, [Online]. Available: https://www.geeksforgeeks.org/difference-between-analog-communication-and-digital-communication/.
+
+[6] N. Apadula, “Advance Your Skills in Wireless Communication Technologies,” IEEE.org, [Online]. Available: https://spectrum.ieee.org/wireless-communication-technologies-courses.  
