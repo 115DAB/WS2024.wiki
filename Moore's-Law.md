@@ -1,12 +1,13 @@
 # The Downfall of Moore's Law and the Post Moore's Law Technologies
-Haoyu Zhang, William Shih, Trevor Cai
+_Group 7: Haoyu Zhang, William Shih, Trevor Cai_
 ***
-## Introduction
-### Overview
+## Overview
+### What is Moore's Law?
 The creation of the transistor at Bell Labs in 1947, sparked a technological revolution, offering a compact alternative to vacuum tubes. Since that groundbreaking moment, the evolution of transistors has been propelled by relentless research and experimentation. This quest for improvement, driven by the constant pursuit of reducing dimensions and enhancing performance, eventually led to the formulation of Moore's Law, a concept that predicted the continuous doubling of transistor density every two years. 
 
 ![rsta20190061f02](https://github.com/115DAB/WS2024/assets/160424232/3733737c-bac5-4cde-a2a5-5e3b514c0dd6)
 
+## Historical Background
 ### Size Improvements
 One pivotal advancement in the relentless pursuit of reducing transistor dimensions has been the integration of strain engineering. In the early 2000s, researchers began exploring the application of mechanical stress to semiconductor materials to enhance carrier mobility, improving the overall performance of transistors. By inducing strain in the crystal lattice of the transistor's channel, electrons experienced less resistance, leading to increased speed and efficiency.
 
@@ -35,10 +36,11 @@ Much research is being done both on the hardware and software side to further pu
 
 ## References
 
-[1] Charles E. Leiserson et al. ,There’s plenty of room at the Top: What will drive computer performance after Moore’s law?.Science368,eaam9744(2020).DOI:10.1126/science.aam9744
+[1] Charles E. Leiserson et al., “There’s plenty of room at the Top: What will drive computer performance after Moore’s law?” Science|AAAS. [Online]. Available: https://www.science.org/doi/full/10.1126/science.aam9744#:~:text=The%20miniaturization%20of%20semiconductor%20transistors,software%2C%20algorithms%2C%20and%20hardware. 
 
-[2] Shalf John 2020 The future of computing beyond Moore’s LawPhil. Trans. R. Soc. A.3782019006120190061 http://doi.org/10.1098/rsta.2019.0061
+[2] Shalf John, “The future of computing beyond Moore’s LawPhil. Trans. R. Soc.” The Royal Society, [Online]. Available: http://doi.org/10.1098/rsta.2019.0061
 
-[3] S. Datta et al., "High mobility Si/SiGe strained channel MOS transistors with HfO/sub 2//TiN gate stack," IEEE International Electron Devices Meeting 2003, Washington, DC, USA, 2003, pp. 28.1.1-28.1.4, doi: 10.1109/IEDM.2003.1269365. 
+[3] S. Datta et al., "High mobility Si/SiGe strained channel MOS transistors with HfO/sub 2//TiN gate stack," IEEE International Electron Devices Meeting 2003, Washington, DC, USA, 2003, pp. 28.1.1-28.1.4,[ Online]. Available: https://ieeexplore.ieee.org/document/1269365
 
-[4] R. Chau, S. Datta, M. Doczy, B. Doyle, J. Kavalieros and M. Metz, "High-/spl kappa//metal-gate stack and its MOSFET characteristics," in IEEE Electron Device Letters, vol. 25, no. 6, pp. 408-410, June 2004, doi: 10.1109/LED.2004.828570.
+[4] R. Chau, S. Datta, M. Doczy, B. Doyle, J. Kavalieros and M. Metz, "High-/spl kappa//metal-gate stack and its MOSFET characteristics," in IEEE Electron Device Letters, vol. 25, no. 6, pp. 408-410, June 2004, [Online]. Available: https://ieeexplore.ieee.org/document/1302242
+
