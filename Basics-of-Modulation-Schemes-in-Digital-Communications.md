@@ -22,7 +22,7 @@ Another form of amplitude modulation is pulse width modulation (PWM) and pulse p
 ### Phase Shift Keying (PSK)
 For Phase Shift Keying (PSK), specific phases of the message waveform are assigned a symbol. These M symbols are typically distributed evenly through 360 degrees and can be represented by an M-PSK constellation. Using phase to carry information has the advantage of not relying as heavily on signal strength, unlike an M-ASK modulation scheme that depends entirely on signal strength. Instead, PSK modulation has the disadvantage of phase delay error where significant phase changes caused by the environment of the signal can result in significant errors in the received bits. This is further exacerbated as the number of symbols increases, reducing the margin of error in phase. One way to correct for this is to use phase information of the carrier wave but differing frequencies may result in different phase delays.
 
-![](https://www.researchgate.net/profile/Kandarpa-Sarma/publication/241194948/figure/fig2/AS:298649809637379@1448215071368/Constellation-diagram-for-4-PSK-and-8-PSK.png)
+![](https://i0.wp.com/www.gaussianwaves.com/gaussianwaves/wp-content/uploads/2020/07/MPSK-signal-space-constellations.png?w=883&ssl=1)
 
 ### Quadrature Amplitude Modulation (QAM)
 As the number of bits per symbol increases, the number of symbols necessary increases exponentially. As a result, using M-ASK or M-PSK modulation schemes alone will cause energy usage to also climb exponentially to maintain the same accuracy. One potential solution is to combine the two using Quadrature Amplitude Modulation (QAM), in which two orthogonal waveforms with varying amplitudes are used to key in different symbols. In this configuration, the constellation’s points are arranged in a square. Using M-QAM allows many more symbols to fit into a constellation as, rather than having a fixed phase or a fixed amplitude, both can be modified to reduce the constellation size and therefore average symbol power. On the other hand, this increases device complexity and subsequently cost.
@@ -47,7 +47,7 @@ When looking at the overall implementation of a communications system, modulatio
 
 [2] M. Lichtman, “A guide to SDR and DSP using python,” PySDR, [Online]. Available: https://pysdr.org/content/digital_modulation.html.
 
-[3] K. K. Sarma, “Constellation diagram for 4-PSK and 8-PSK,” ResearchGate, [Online]. Available: https://www.researchgate.net/figure/Constellation-diagram-for-4-PSK-and-8-PSK_fig2_241194948 
+[3] Mathuranathan, “MPSK modulation: simulate in Matlab & Python.” GaussianWaves, [Online]. Available: https://www.gaussianwaves.com/2012/07/simulation-of-m-psk-modulation-techniques-in-awgn-channel/.
 
 [4] Mathuranathan, “QAM modulation: simulate in MATLAB & Python,” GaussianWaves, [Online]. Available: https://www.gaussianwaves.com/2012/10/qam-modulation-simulation-matlab-python/. 
 
