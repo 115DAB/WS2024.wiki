@@ -75,6 +75,8 @@ Figure 5: PLL with Frequency Divider [1]
 One method of demodulating amplitude-modulated (AM) signals is using a system based on a phase locked loop. An additional phase shifter, phase detector, and output filter are added to the original system (Figure 6). This method produces better results than a classic envelope detector, but has higher complexity and cost, so it is not used in most commercial AM radios [8].
 
 <p align="center"> 
+<img width="300" src="https://github.com/115DAB/WS2024/assets/86328446/3aa2bb69-d666-4d32-b997-c7e86b0caf49">
+<p align="center"> 
 Figure 6: AM Demodulator [8]
 </p>
 
@@ -83,6 +85,8 @@ Figure 6: AM Demodulator [8]
 Binary phase shift keying (BPSK) is a type of modulation used in transmission of digital information. The data signal is constructed so that the BPSK signal will have no carrier component at the frequency of a sinusoidal carrier. Therefore, demodulation of the BPSK signal requires a sinusoid with the same phase as the carrier signal [8]. Such a demodulator can be constructed with a squaring loop in which the phase-locked loop acts like a narrowband filter (Figure 7).
 
 <p align="center"> 
+<img width="300" src="https://github.com/115DAB/WS2024/assets/86328446/721f09a3-cbc9-44d4-b55b-34954205d132">
+<p align="center"> 
 Figure 7: Squaring Loop Data Demodulator [8]
 </p>
 
@@ -90,6 +94,8 @@ Figure 7: Squaring Loop Data Demodulator [8]
 
 The Doppler effect causes the frequency of waves to shift based on relative motion of the observer and the source of the wave. A Doppler-shifted signal has an uncertain amount of Doppler shift, causing an uncertainty in signal frequency. One solution to this issue that also produces low noise is a phase-locked receiver, which unlike other methods that utilize a wide bandwidth receiver, can use a bandwidth comparable to that of the signal. Phase-locked receivers are widely used in satellite applications [8].
 
+<p align="center"> 
+<img width="300" src="https://github.com/115DAB/WS2024/assets/86328446/9e4ddd8a-ce45-4060-bdda-2e819938ac3e">
 <p align="center"> 
 Figure 8: Phase-Locked Receiver [8]
 </p>
