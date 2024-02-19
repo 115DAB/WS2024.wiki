@@ -22,7 +22,9 @@ A basic PLL structure consists of three main building blocks in a negative feedb
 
 A phase detector (PD) compares the phase of the PLL input signal with the phase of the output signal and generates an error signal. One simple example of a phase detector is an exclusive OR (XOR) gate [2]. As seen in Figure 2, when there is a nonzero phase or frequency difference (input and output signals are not equal for a certain period of time), the output of the XOR gate is high. This XOR gate PD detects errors on both the rising and falling edges of the signals; other PD circuits may detect only rising or only falling edge errors.
 
+<p align="center"> 
 Figure 2: XOR Gate Phase Detector [2]
+</p>
 
 ## B. Low Pass Filter
 
@@ -33,11 +35,15 @@ The average voltage of the phase detector output is linearly proportional to the
 A voltage controlled oscillator (VCO) is an oscillator that generates a signal whose frequency is proportional to a control voltage. In a PLL, this control voltage is the filtered phase detector output from the LPF.
 
 
+<p align="center"> 
 Figure 3: Response of PLL to Phase Error [2]
+</p>
 
 When there is a phase difference between the PLL input and output signals, the average of the PD output increases, which increases the VCO control voltage after some delay. This causes the frequency of the VCO to become higher than the input signal, which gradually reduces the phase error (Figure 3). After a certain period of time, the output phase syncs up with the input phase, the PD output average decreases, and the VCO frequency will lower back to the input frequency. A similar process occurs if there is a frequency difference between the PLL input and output signals (Figure 4).
 
+<p align="center"> 
 Figure 4: Response of PLL to Frequency Error [2]
+</p>
 
 # IV. Applications
 
@@ -49,25 +55,33 @@ A phase-locked loop can serve as a frequency synthesizer that generates a high f
 
 The system is constructed by adding a frequency divider in the negative feedback path (Figure 5), functioning similarly to an op-amp based non inverting amplifier. If the frequency divider reduces the PLL output frequency by a factor of N, the PLL feedback response will produce an output frequency that is N times higher than the input reference frequency. In most applications, the reference signal is driven by a crystal oscillator, which has low noise. Therefore the system can generate a wide range of frequencies that are multiples of the original frequency, while also maintaining good stability [7].
 
+<p align="center"> 
 Figure 5: PLL with Frequency Divider [1]
+</p>
 
 ## B. Demodulation of Amplitude-Modulated Signals
 
 One method of demodulating amplitude-modulated (AM) signals is using a system based on a phase locked loop. An additional phase shifter, phase detector, and output filter are added to the original system (Figure 6). This method produces better results than a classic envelope detector, but has higher complexity and cost, so it is not used in most commercial AM radios [8].
 
+<p align="center"> 
 Figure 6: AM Demodulator [8]
+</p>
 
 ## C. Demodulation of BPSK Signals
 
 Binary phase shift keying (BPSK) is a type of modulation used in transmission of digital information. The data signal is constructed so that the BPSK signal will have no carrier component at the frequency of a sinusoidal carrier. Therefore, demodulation of the BPSK signal requires a sinusoid with the same phase as the carrier signal [8]. Such a demodulator can be constructed with a squaring loop in which the phase-locked loop acts like a narrowband filter (Figure 7).
 
+<p align="center"> 
 Figure 7: Squaring Loop Data Demodulator [8]
+</p>
 
 ## D. Phase-Locked Receivers
 
 The Doppler effect causes the frequency of waves to shift based on relative motion of the observer and the source of the wave. A Doppler-shifted signal has an uncertain amount of Doppler shift, causing an uncertainty in signal frequency. One solution to this issue that also produces low noise is a phase-locked receiver, which unlike other methods that utilize a wide bandwidth receiver, can use a bandwidth comparable to that of the signal. Phase-locked receivers are widely used in satellite applications [8].
 
+<p align="center"> 
 Figure 8: Phase-Locked Receiver [8]
+</p>
 
 # V. References
 
