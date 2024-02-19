@@ -23,9 +23,11 @@ Timekeeping is an important part of UART communication as the data line switches
 ## Data Transmit
 To write data to the TX pin, the processor loads the bytes into a FIFO (first in, first out) transmit buffer register. The transmit register performs a parallel to serial conversion and loads serial data into a shift register. In every transmit clock cycle received, the shift register shifts out one bit stored, creating a serial data stream. The buffer register refills the shift register automatically, and the transmit logic sends a TX empty flag to the processor when the buffer is empty, indicating the data writing is complete [5].
 
+
 ## Data Receive
 To read data from the RX pin, the shift register on the receiver will start to shift in incoming bits after the “start of data” pattern has been detected. When the shift register is full, it sends an RX flag to the processor, indicating data has been received, and writes the data to a FIFO receive buffer, performing a serial to parallel conversion. The processor will then decide when or whether to read the data stored in the receive buffer. 
 To decide whether an incoming bit is 0 or 1, we sample the bit at around its mid-point.  For example, if the sample clock is 16x faster (16x oversampling) than the transmit clock, the receiver samples the incoming bit at the 7th, 8th, and 9th of the sample clock cycle, and the majority rule applies to decide if the incoming bit is 0 or 1. After 16 cycles of the sample clock, the next input bit will begin. Higher oversampling rate and the majority rule protect the signal integrity at the cost of more power consumption [5].
+
 
 # UART Packets
 A UART packet consists of four parts: start bit, data frame, parity bit, and stop bit(s). The most used setting of a packet is 8-bit (1-byte) data frame, no parity bit, and 1 stop bit (aka 8N1). 
@@ -34,24 +36,31 @@ A UART packet consists of four parts: start bit, data frame, parity bit, and sto
 
 _Figure 3: UART packet format [1]._
 
+
 ## Baud Rate
 No clock signal is shared between two devices. To allow communication between two devices, the baud rate, which tells the clock frequency of the UART packets, must be configured to be the same on both devices. Only one bit would be read and/or sent by a device within one clock cycle specified by the baud rate. If the baud rates are mismatched, two devices would not understand each other, as the data samples taken may be spread between multiple bits, and some bits may not be sampled at all. 
+
 
 ## Start Bit
 The transmission line keeps in high (1) when no packet is being transmitted. To start transferring data, the first bit of a packet would be pulled down to low (0) for one clock cycle. This provides a way of synchronizing the clocks between two devices – the falling edge of the start bit should match the start of a sampling clock cycle. 
 
+
 ## Data Frame
 The data frame contains the actual message the packet is carrying. The minimum length of the data frame is 5 bits. The maximum length of the data frame and the parity bit together is 9 bits, which means when a parity bit is included in a packet, the maximum length of the data frame is 8 bits. Usually, the data frame is least-significant bit first.
+
 
 ## Parity Bit
 To improve transmission accuracy, a parity bit can be included in a packet to verify the data frame. The parity bit tells the oddness of the total number of 1’s in the data frame. For example, if the data frame is 01101101, the total number of 1’s is 5 (odd number), thus the parity bit is 1. The parity bit can tell if one bit in the data frame is changed during transmission.
 
+
 ## Stop Bit(s)
 To end a packet, the data line is pulled up to high (1) for one or two clock cycles, depending on the settings.
+
 
 # Modern Applications
 UART’s popularity has been decreasing in recent years, with protocols such as SPI and I2C replacing it. Instead of communicating over a serial port, modern computers and peripherals now use USB and Ethernet. However, UART is still used in communication that requires lower-speed applications, because it is simple, low-cost, and easy to implement. 
 Communication in UART can be simplex (data sent in one direction), half-duplex (each side sends different data but one at a time), or full-duplex (both sides send data and receive data simultaneously). 
+
 
 ## Common applications of UART
 - Serial Communication between Microcontrollers and Peripherals: UART is commonly used in embedded systems for communication between microcontrollers and peripheral devices such as sensors, displays, motors, and so on. It allows those devices to exchange data reliably over a simple connection.
@@ -64,8 +73,10 @@ Communication in UART can be simplex (data sent in one direction), half-duplex (
 
 _Figure 4: UART application [7]._
 
+
 # Comparison Between Protocols
 Some other protocols such as SPI and I2C are also widely used in communications. Each of them has some similarities and differences between each other. 
+
 
 ## Communication Method
 - UART uses a point-to-point communication method, allowing bidirectional serial communication between two devices.
@@ -86,10 +97,12 @@ _Figure 6: SPI Communication [6]._
 
 _Figure 7: I2C Communication [6]._
 
+
 ## Number of Pins
 - UART: Typically requires two pins for communication. One for transmitting (TX) and one for receiving (RX).
 - SPI: Typically requires four pins for communication. One for data input (MISO), one for data output (MOSI), one for a serial clock (SCLK), and one for chip select (NSS/CS).
 - I2C: Typically requires two pins for communication. One for data (SDA) and one for clock signal (SCL).
+
 
 ## Data Speed
 - UART: operates in the range of about 230 Kbps to 460 Kbps.
@@ -97,18 +110,22 @@ _Figure 7: I2C Communication [6]._
 - I2C: supports 100 Kbps, 400 Kbps, and 3.4 Mbps. 
 The difference in speed between UART, SPI, and I2C comes from variations in their underlying communication methods, hardware requirements, and signaling protocols. While UART prioritized simplicity, SPI emphasizes high-speed full-duplex communication, and I2C focuses on multi-device flexibility, resulting in distinct speed characteristics for each protocol.  
 
+
 ## Hardware Complexity
 - UART: Requires minimal hardware, making it straightforward to implement in both hardware and software.
 - SPI: Requires more hardware, such as additional pins and potentially more complex circuitry, especially when there are multiple slave devices.
 - I2C: Requires less hardware compared to SPI, because it only uses two pins for communication and supports multi-master operation.
+
 
 ## Applications
 - UART: Typically used in applications where simplicity and low-cost communication are prioritized, such as serial communication between microcontrollers and peripheral devices.
 - SPI: Typically used high-speed communication between multiple devices on the same master device. Such as sensors, data converters, and memory chips.
 - I2C: Typically used in consumer electronics, computer peripherals, and external storage devices because it supports various device classes. 
 
+
 # Conclusion
 As one of the oldest but simplest communication protocols, UART is still an important piece in modern communications. The advantages and disadvantages of using UART are very straightforward: it is slow, and it can only connect between two devices, but it is simple enough and cheap enough. These features will help UART maintain a unique position in modern applications.
+
 
 # References
 [1]	Eric Peňa and Mary Grace Legaspi, “UART: A Hardware Communication Protocol Understanding Universal Asynchronous Receiver/Transmitter”. https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html 
