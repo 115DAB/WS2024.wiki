@@ -13,7 +13,6 @@ In 1969, American electronics manufacturer Signetics Corporation developed an in
 # III. Structure
 
 <p align="center"> 
-
 Figure 1: Basic PLL Structure [2]
 </p>
 
