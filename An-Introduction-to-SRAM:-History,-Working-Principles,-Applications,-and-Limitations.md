@@ -28,7 +28,7 @@ As shown in Fig 1, the system receives N bits of address input, subsequently pro
 ## SRAM Basic Operation
 ### Read Opeartion
 
-![Fig.2 SRAM Cell](https://github.com/GarySuuu/115da/blob/main/Fig_2_Cell.png)
+![Fig.2 SRAM Cell](https://github.com/GarySuuu/115da/blob/main/Fig_2.png)
 
 _Fig.2 SRAM Cell [8]_
 
