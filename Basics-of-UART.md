@@ -24,7 +24,7 @@ To write data to the TX pin, the processor loads the bytes into a FIFO (first in
 To read data from the RX pin, the shift register on the receiver will start to shift in incoming bits after the “start of data” pattern has been detected. When the shift register is full, it sends an RX flag to the processor, indicating data has been received, and writes the data to a FIFO receive buffer, performing a serial to parallel conversion. The processor will then decide when or whether to read the data stored in the receive buffer. 
 To decide whether an incoming bit is 0 or 1, we sample the bit at around its mid-point.  For example, if the sample clock is 16x faster (16x oversampling) than the transmit clock, the receiver samples the incoming bit at the 7th, 8th, and 9th of the sample clock cycle, and the majority rule applies to decide if the incoming bit is 0 or 1. After 16 cycles of the sample clock, the next input bit will begin. Higher oversampling rate and the majority rule protect the signal integrity at the cost of more power consumption [5].
 
-# URAT Packets
+# UART Packets
 A UART packet consists of four parts: start bit, data frame, parity bit, and stop bit(s). The most used setting of a packet is 8-bit (1-byte) data frame, no parity bit, and 1 stop bit (aka 8N1). 
 
 ![UART Packet Format](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/UART%20Packet%20Format.svg)
