@@ -4,7 +4,8 @@ University of California, Los Angeles
 Los Angeles, California, United States of America
 Email: {ava24, amandahacker}@ucla.edu
 
-I. INTRODUCTION
+## I. INTRODUCTION
+
 With recent advancements in high frequency circuits har-
 nessing the singular properties of sub-mm waves, terahertz
 (THz) technology are now being considered a promising
@@ -17,7 +18,9 @@ technologies, this article will discuss the electromagnetic the-
 ory of terahertz waves, the history and development of modern
 terahertz technology, current and potential applications and
 existing challenges or limitations.
-II. THEORY AND HISTORY
+
+## II. THEORY AND HISTORY
+
 Terahertz technologies are broadly categorized as electronic
 systems utilizing electromagnetic waves between 100 GHZ to
 10 THz, otherwise known as the Terahertz gap between mi-
@@ -51,8 +54,10 @@ Fig. 1: Transistor cutoff frequency vs Transistor density for
 SiGe BiCMOS and Silicon CMOS technologies [4].
 are even exploring terahertz wireless communication to utilize
 untouched bandwidth.
-III. APPLICATION AND LIMITATION IN WIRELESS
+
+## III. APPLICATION AND LIMITATION IN WIRELESS
 COMMUNICATIONS
+
 As the use of electronic devices expands so will demands for
 increasing data rates. Since more users are occupying frequen-
 cies in modern networks, the amount of available frequencies
@@ -96,7 +101,9 @@ converters required to perform modulation and demodulation
 such as ADCs and DACs exhibit poor capabilities at high
 sampling rates required by proper modulation of terahertz
 waves and large power consumption at high frequencies [4].
-IV. APPLICATIONS IN IMAGING
+
+## IV. APPLICATIONS IN IMAGING
+
 Advancements in terahertz technology have contributed
 greatly to medical imaging, especially in detecting and iden-
 tifying cancerous tumors. Earlier imaging techniques can
@@ -152,7 +159,9 @@ fat are more clearly defined in high resolution spectral graphs
 than in hematoxylin-eosin (HE) stained pathology samples, the
 current golden standard of margin assessment as seen in Fig.
 3 [9].
-V. CONCLUSION
+
+## V. CONCLUSION
+
 Biomedical imaging and wireless communications provide
 just a glimpse of the capabilities of terahertz technology.
 Other applications include spectroscopy of particles in the
@@ -169,8 +178,10 @@ to the general public and entrance to industry in consumer
 applications, research and development continues to show its
 great promise across multiple disciplines that will improve all
 aspects of everyday life.
+
 **Word Count: 1214**
-REFERENCES
+
+## REFERENCES
 [1] P. Sethy, S. Pratyush, R. Mishra, and S. Behera, “An introduction to
 terahertz technology, its history, properties and application,” 02 2015.
 [2] Y. Huang, Y. Shen, and J. Wang, “From terahertz
