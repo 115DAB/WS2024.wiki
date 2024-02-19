@@ -6,13 +6,16 @@ PLLs are commonly used in integrated circuits for a variety of applications, fro
 
 # II. History
 
-Phase-locked loops were first described in 1932 by Henri de Bellescize in a paper published in French journal L'Onde Électrique. It was proposed as a method to stabilize oscillator frequencies. The concept was used in the 1930s in analog television receivers, synchronizing vertical and horizontal sweep circuits to video signals [3]. There was also continuing interest in synchronization due to usage in local oscillators in FM demodulation and atomic particle accelerator amplifiers. In the 1950s, analog phase-locked loops were mainly used to increase power level and attenuate noise in FM signal receivers, reduce the frequency noise of high powered oscillators, and as narrow bandwidth filters [4].
+Phase-locked loops were first described in 1932 by Henri de Bellescize in a paper published in French journal *L'Onde Électrique*. It was proposed as a method to stabilize oscillator frequencies. The concept was used in the 1930s in analog television receivers, synchronizing vertical and horizontal sweep circuits to video signals [3]. There was also continuing interest in synchronization due to usage in local oscillators in FM demodulation and atomic particle accelerator amplifiers. In the 1950s, analog phase-locked loops were mainly used to increase power level and attenuate noise in FM signal receivers, reduce the frequency noise of high powered oscillators, and as narrow bandwidth filters [4].
 
 In 1969, American electronics manufacturer Signetics Corporation developed an integrated circuit version of a phase-locked loop using BJTs, bypassing the original issue of high complexity and leading to phase-locked loops becoming more practical and widespread, especially in communications systems [3][5].  Phase locking was used in military and space applications, as well as consumer electronic products. Around this time, digital phase-locked loops were also used as a critical building block for digital communications and tracking receivers [6].
 
 # III. Structure
 
+<p align="center"> 
+
 Figure 1: Basic PLL Structure [2]
+</p>
 
 A basic PLL structure consists of three main building blocks in a negative feedback loop: a phase detector (PD), a low pass filter (LPF), and a voltage controlled oscillator (VCO). 
 
