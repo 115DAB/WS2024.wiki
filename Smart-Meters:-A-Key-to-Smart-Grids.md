@@ -7,7 +7,7 @@ A key technology adopted by smart grids is advanced metering infrastructure (AMI
 
 <img src="https://github.com/115DAB/WS2024/assets/68304412/4db8356e-abbb-47a4-ac1a-db17663397d7" width="500" height="500">
 
-Fig 1. Pictorial representation of traditional electrical grids versus next generation smart grids. Decentralized and local sources of energy, as well as two-way communication links, are key pillars of the smart grid [3].
+_Fig 1. Pictorial representation of traditional electrical grids versus next generation smart grids. Decentralized and local sources of energy, as well as two-way communication links, are key pillars of the smart grid [3]._
 
 # Smart Metering
 Smart metering is integral to AMI. It provides the ability for daily collection of voltage and current data on the consumer end through two-way communication systems. There are several advantages to collecting data more frequently as opposed to the previous once a month collection system. Some of these advantages include: 
@@ -20,7 +20,7 @@ To realize smart metering, an installation is required on the consumer end. A bl
 
 ![SM Block Diagram](https://github.com/115DAB/WS2024/assets/68304412/c97a2216-34af-4d33-a4c5-45523f57444d)
 
-Fig 2. Smart Meter Block Diagram [5].
+_Fig 2. Smart Meter Block Diagram [5]._
 
 The microcontroller is responsible for maintaining cohesion of the entire smart metering unit as well as performing the majority of the data processing, including the execution of machine learning algorithms to interpret the meaning of the collected data. Additionally, the microcontroller manages data storage, determines which energy source powers the system, and controls the data sent to the communications unit for the two-way communication aspect of the AMI. 
 
@@ -30,7 +30,7 @@ The energy measurement unit is an integrated sensing circuit that collects volta
 
 ![Typical applications circuit](https://github.com/115DAB/WS2024/assets/68304412/32354402-1ad4-4a74-b0be-29934e7b470b)
 
-Fig 3. Typical circuit diagram for an energy measurement unit in a smart meter device [6].
+_Fig 3. Typical circuit diagram for an energy measurement unit in a smart meter device [6]._
 
 # Current and Voltage Measurement Methods in Energy Metering ICs:
 Although different ICs have different approaches to conditioning and processing voltage and current signals, the fundamental measurement methodology for these signals remains similar across most energy measurement units in this application, and so the ADE9153A can be studied to understand the workings of a typical EMU. 
