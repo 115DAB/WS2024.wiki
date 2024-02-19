@@ -1,3 +1,5 @@
+Group 3: Zayyir Ahmed, Arthur Yang, Thomas Chu 
+
 ## **Introduction & Background**
 
 In many modern electronics systems, the complexity resulting from increased power supply demands by loads, such as up to 100A for ASIC systems, requires power management design solutions [2]. Linear voltage regulation is one way to maintain load voltage and current requirements in a given system. Linear voltage regulators are systems involving pass transistor elements and closed feedback loops configured in various topologies that can act to ensure a steady output voltage lower than the input voltage, across a given output load irrespective of input voltage fluctuations [7]. 
