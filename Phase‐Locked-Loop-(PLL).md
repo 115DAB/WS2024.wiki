@@ -1,3 +1,5 @@
+_Group 2: Julia Bi (605502913), Sophia Du (605599095)_
+
 # I. Introduction
 
 A Phase-Locked Loop (PLL) is a negative feedback circuit that replicates the phase and frequency of an input reference signal. The PLL compares the phase of the input signal to the phase of a generated output signal and adjusts the output frequency so that the signals are in phase, thus "locking" the phase of the output to the input. Since the phase difference is constant, the input and output frequencies are equalized [1].
