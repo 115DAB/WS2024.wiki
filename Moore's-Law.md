@@ -1,4 +1,4 @@
-# The Downfall of Moore's Law and the Post Moore's Law Technologies
+# The Downfall of Moore's Law and Post Moore's Law Technologies
 _Group 7: Haoyu Zhang, William Shih, Trevor Cai_
 ***
 ## Overview
