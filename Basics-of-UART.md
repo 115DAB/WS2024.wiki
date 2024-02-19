@@ -6,6 +6,7 @@ UART is one of the earliest serial communication protocols. It was proposed by G
 
 _Figure 1: Block diagram of WD1402A [2]._
 
+
 # Hardware Setup (Circuitry) of UART
 UART only requires two wires to communicate in both directions: TX, the transmitter, and RX, the receiver. To send data from device A to device B, we connect TX pin of A to the RX pin of B to achieve a one-way data communication. 
 To communicate legitimately, UART needs the three blocks: timekeeping, transmitting, and receiving.
