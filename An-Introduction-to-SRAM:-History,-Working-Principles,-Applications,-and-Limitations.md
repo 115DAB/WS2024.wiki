@@ -1,8 +1,10 @@
-Group 4, Henry Jiang, Gary Su, Yifu Li
+**Group 4: Henry Jiang, Gary Su, Yifu Li**
 
-**Abstract —** This article introduces the concept of Static Random Access Memory (SRAM) in an encyclopedic approach. The article contains a high-level introduction, the history of SRAM, the basic mechanism, and the application and limitations of current SRAM technologies.
+### Abstract 
+This article introduces the concept of Static Random Access Memory (SRAM) in an encyclopedic approach. The article contains a high-level introduction, the history of SRAM, the basic mechanism, and the application and limitations of current SRAM technologies.
 
-**Keywords —** RAM, SRAM, Memory Array, Sense Amplifier, Transistor
+### Keywords 
+RAM, SRAM, Memory Array, Sense Amplifier, Transistor
 
 ## Introduction
 Random-access memory (RAM) is a type of data storage directly connected to the CPU, allowing for high-speed read and write operations. Compared to Sequential Access Memory, SRAM’s advantage lies in eliminating the need for sequential reading, providing uniform access time to all memory addresses. RAM is widely used in high-speed devices but is volatile, meaning it loses data when power is off [1].
@@ -19,7 +21,7 @@ In the context of a memory array with a dimension of  2N✕ M bits consisting of
 
 ![Fig.1 Memory Array Basic Structure](https://github.com/GarySuuu/115da/blob/main/Fig_1_MA.png)
 
-Fig.1 Memory Array Basic Structure
+_Fig.1 Memory Array Basic Structure_
 
 As shown in Fig 1, the system receives N bits of address input, subsequently producing M bits (in this case, 3 bits) of target data as output. The address data is directed to a decoder that is responsible for activating one of the entries, known as the wordlines in the memory array. They are associated with specific rows and responsible for activating bit cells for data reading and editing purposes. The bitlines are introduced in the system to control reading and writing data in the bit cells. bitlines serve the purpose of communicating with the individual bit cells aligned with the active wordline. In the read mode, bitlines extract data to the output, while during the write mode, they edit the data within the bit cells. [7]
 
@@ -28,7 +30,7 @@ As shown in Fig 1, the system receives N bits of address input, subsequently pro
 
 ![Fig.2 SRAM Cell](https://github.com/GarySuuu/115da/blob/main/Fig_2_Cell.png)
 
-Fig.2 SRAM Cell [8]
+_Fig.2 SRAM Cell [8]_
 
 For the read operation, as shown in Fig 2, the BL (bitline) and BLB (bitline bar) will first be precharged to a reference voltage, usually half of the VDD voltage. This will establish a stable reference for changes that may be detected on the bitlines after a cell is activated. In order to activate the cell of our interest, its horizontal WL (wordline) must be brought to a logic “1” that opens T1 and T2. The data bit represented at node Q will then attempt to charge/discharge BL depending on the data bit. BL will be charged if Q is “1” and discharged if Q is “0”. BLB will behave in a complementary way to BL, which creates a small change in voltages. The difference in voltages will be amplified by the Sense Amplifier (SA) in later stages. 
 
@@ -41,7 +43,7 @@ For instance, to write a logic "1" into a memory cell, the true bit line (BL) is
 
 ![Fig.3 Precharge Circuit](https://github.com/GarySuuu/115da/blob/main/Fig_3_PC.png)
 
-Fig.3 Precharge Circuit [9]
+_Fig.3 Precharge Circuit [9]_
 
 In SRAM, the precharge circuit restores the bitlines to a reference voltage before read or write operations. Figure 3 shows a simple precharge circuit with three PMOS. The PMOS on the BL and  BLB are connected to a VCC with an additional PMOS in between two bitlines to ensure the same voltage level across. The signal PRE# will be pulled low to logic “0” during precharge. This turns all PMOS on and the bitlines are charged to a desired reference level.
 
