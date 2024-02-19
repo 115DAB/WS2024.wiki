@@ -54,6 +54,9 @@ Fig. 1: Transistor cutoff frequency vs Transistor density for
 SiGe BiCMOS and Silicon CMOS technologies [4].
 are even exploring terahertz wireless communication to utilize
 untouched bandwidth.
+![diffCMOS(1)](https://github.com/115DAB/WS2024/assets/46287252/ecc2a909-956f-42e9-b7fc-a27e9aaf4c59)
+Fig. 1: Transistor cutoff frequency vs Transistor density for
+SiGe BiCMOS and Silicon CMOS technologies [4].
 
 ## III. APPLICATION AND LIMITATION IN WIRELESS
 COMMUNICATIONS
@@ -104,6 +107,12 @@ waves and large power consumption at high frequencies [4].
 
 ## IV. APPLICATIONS IN IMAGING
 
+![terahertzimages(1)](https://github.com/115DAB/WS2024/assets/46287252/554fabff-29b9-4e8c-9bb2-3e39a38d3ed9)
+Fig. 2: (a) Terahertz image with pixel size of 500 um and (b)
+Hematoxylin-eosin stained image of fresh rat brain tissue
+showing the calculated probability of finding cancerous
+tissue (red) versus normal tissue (blue) at a given point [8].
+
 Advancements in terahertz technology have contributed
 greatly to medical imaging, especially in detecting and iden-
 tifying cancerous tumors. Earlier imaging techniques can
@@ -132,6 +141,11 @@ researchers were able to develop an algorithm to determine
 the probability of tissue being cancerous or normal in a high
 resolution while improving detection of tumor margins and
 surrounding edema [8].
+
+![Cancer(1)](https://github.com/115DAB/WS2024/assets/46287252/c0a405c8-a788-4a49-8c07-93c45bef20ea)
+Fig. 3: Thz images of xenograft mice tumor (human tumor
+transplanted into immunocompromised mice) (a) pathology image of hematoxylin-eosin stained tissue, (b) THz image of freshly excised tissue, (c) pathology image of sample in (a), (d) Thz image of formalin-fixed, paraffin-embedded (FFPE) block tissue, and (e) statistical classification [9].
+
 Another example of successful imaging using terahertz
 technologies is detection of breast cancer tumors, which
 collectively accounts for over 10 percent of all global can-
