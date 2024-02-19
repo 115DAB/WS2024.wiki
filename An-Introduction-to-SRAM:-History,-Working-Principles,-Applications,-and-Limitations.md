@@ -16,14 +16,18 @@ The memory array, a fundamental element within data storage systems, plays a piv
 
 In the context of a memory array with a dimension of  2N✕ M bits consisting of rows and M columns, data storage or retrieval demands an input of N bits of address data. For example, a  235  memory array will need 3 bits of address data to locate the targeted 5 bits of output data.
 
-[FIG 1 HERE](https://github.com/GarySuuu/115da/blob/main/Weixin%20Image_20240112203540.jpg)
+![Fig.1 Memory Array Basic Structure](https://github.com/GarySuuu/115da/blob/main/Fig_1_MA.png)
+
+Fig.1 Memory Array Basic Structure
 
 As shown in Fig 1, the system receives N bits of address input, subsequently producing M bits (in this case, 3 bits) of target data as output. The address data is directed to a decoder that is responsible for activating one of the entries, known as the wordlines in the memory array. They are associated with specific rows and responsible for activating bit cells for data reading and editing purposes. The bitlines are introduced in the system to control reading and writing data in the bit cells. bitlines serve the purpose of communicating with the individual bit cells aligned with the active wordline. In the read mode, bitlines extract data to the output, while during the write mode, they edit the data within the bit cells. [7]
 
 ## SRAM Basic Operation
 ### Read Opeartion
 
-FIG 2 HERE
+![Fig.2 SRAM Cell](https://github.com/GarySuuu/115da/blob/main/Fig_2_Cell.png)
+
+Fig.2 SRAM Cell [8]
 
 For the read operation, as shown in Fig 2, the BL (bitline) and BLB (bitline bar) will first be precharged to a reference voltage, usually half of the VDD voltage. This will establish a stable reference for changes that may be detected on the bitlines after a cell is activated. In order to activate the cell of our interest, its horizontal WL (wordline) must be brought to a logic “1” that opens T1 and T2. The data bit represented at node Q will then attempt to charge/discharge BL depending on the data bit. BL will be charged if Q is “1” and discharged if Q is “0”. BLB will behave in a complementary way to BL, which creates a small change in voltages. The difference in voltages will be amplified by the Sense Amplifier (SA) in later stages. 
 
@@ -32,13 +36,15 @@ For the SRAM write operation, similar to the read operation, the process begins 
 
 For instance, to write a logic "1" into a memory cell, the true bit line (BL) is conditioned to a voltage level of VDD. This conditioning results in the desired logic state for the cell's storage nodes, influencing the state of Q to be a logic "1". At the same time, the complementary BL is conditioned to the opposite voltage level, such as VSS, to set Q into logic “0” [8]. The cross-coupled inverter ensures a proper latch of data, and the conditioned bit lines reinforce the retention of the logic state within the memory cell. After the write cycle, the wordline will be deactivated, and the bitlines are again precharged to the reference voltage in preparation for the next access cycle. 
 
-###Precharger
+### Precharger
 
-FIG 3 HERE
+![Fig.3 Precharge Circuit](https://github.com/GarySuuu/115da/blob/main/Fig_3_PC.png)
+
+Fig.3 Precharge Circuit [9]
 
 In SRAM, the precharge circuit restores the bitlines to a reference voltage before read or write operations. Figure 3 shows a simple precharge circuit with three PMOS. The PMOS on the BL and  BLB are connected to a VCC with an additional PMOS in between two bitlines to ensure the same voltage level across. The signal PRE# will be pulled low to logic “0” during precharge. This turns all PMOS on and the bitlines are charged to a desired reference level.
 
-###Sense Amplifier (S/A)
+### Sense Amplifier (S/A)
 During the read cycle, the sense amplifier plays a role in detecting subtle voltage changes between two precharged bitlines and amplifying the difference to determine whether a cell is storing logic "1" or "0". If the two bitlines are not at the same voltage level, the sense amplifier may misread the input, resulting in inaccurate output. To avoid misreads, the sense amplifier should wait for a specific duration after the opening of T1 and T2. This delay allows the cell to fully discharge onto the bitlines, creating a sufficiently large voltage difference for the sense amplifier [8]. 
 
 ## Application
