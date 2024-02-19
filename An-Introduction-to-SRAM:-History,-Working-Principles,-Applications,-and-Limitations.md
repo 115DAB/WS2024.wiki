@@ -1,3 +1,4 @@
+Group 4, Henry Jiang, Gary Su, Yifu Li
 
 **Abstract —** This article introduces the concept of Static Random Access Memory (SRAM) in an encyclopedic approach. The article contains a high-level introduction, the history of SRAM, the basic mechanism, and the application and limitations of current SRAM technologies.
 
