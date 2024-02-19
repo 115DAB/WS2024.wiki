@@ -1,10 +1,10 @@
 # Backgrounds
 Universal Asynchronous Receiver-Transmitter (UART) is a device-to-device serial data transmission protocol. As one of the serial communication protocols, UART transmits data bit-by-bit sequentially, which means one bit is transmitted at a time. It is also an asynchronous protocol, meaning that UART is not dependent on a clock signal shared among devices. Instead, each packet sent using UART would be framed by a start bit and a stop bit. UART can support up to full-duplex communications, which allows data transmission in both directions simultaneously. 
-UART is one of the earliest serial communication protocols. It was proposed by Gordon Bell in order to free up the main processor from handling data transmission tasks. The first individual UART transceiver IC WD1402A was developed by Western Digital in 1971[2]. A UART communication system only requires a maximum of two wires. Even though some other more sophisticated serial protocols such as USB are more commonly used nowadays, UART still has a place in modern communications due to its simplicity.
+UART is one of the earliest serial communication protocols. It was proposed by Gordon Bell in order to free up the main processor from handling data transmission tasks. The first individual UART transceiver IC WD1402A was developed by Western Digital in 1971 [2]. A UART communication system only requires a maximum of two wires. Even though some other more sophisticated serial protocols such as USB are more commonly used nowadays, UART still has a place in modern communications due to its simplicity.
 
 ![WD1402A UART chip](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/Block_Diagram_WD1402A.jpg)
 
-_Figure 1: Block diagram of WD1402A[2]._
+_Figure 1: Block diagram of WD1402A [2]._
 
 # Hardware Setup (Circuitry) of UART
 UART only requires two wires to communicate in both directions: TX, the transmitter, and RX, the receiver. To send data from device A to device B, we connect TX pin of A to the RX pin of B to achieve a one-way data communication. 
@@ -12,7 +12,7 @@ To communicate legitimately, UART needs the three blocks: timekeeping, transmitt
 
 ![Block Diagram of a UART IC](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/Block_Diagram_UARTIC.png)
 
-_Figure 2: Block diagram of a UART IC[5]._
+_Figure 2: Block diagram of a UART IC [5]._
 
 ## Clocks
 Timekeeping is an important part of UART communication as the data line switches between logic 1 and logic 0’s to indicate the 1 and 0 bit. To read the input and write to output correctly, we need clocks to decide the time to read and write data. From the fastest system clock given by the processor, UART’s clock generator generates a sample clock and a transmit (baud rate) clock. The sample clock is usually 3,8, or 16 times faster than the transmit clock [5].
@@ -59,7 +59,7 @@ Communication in UART can be simplex (data sent in one direction), half-duplex (
 - Wireless Communications: UART can also be used in wireless communications, such as Bluetooth and Wi-Fi connections. Microcontrollers can communicate wirelessly with other devices by sending UART data and receiving data to transfer to other wireless devices. Wireless communication can be either Half-duplex or Full-duplex. For example, Bluetooth is typically Full-duplex, and radio frequency (RF) protocols are usually operating in Half-duplex. 
 ![Examples of UART applications](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/UART_Applications.png)
 
-_Figure 4: UART application[7]._
+_Figure 4: UART application [7]._
 
 # Comparison Between Protocols
 Some other protocols such as SPI and I2C are also widely used in communications. Each of them has some similarities and differences between each other. 
@@ -69,19 +69,19 @@ Some other protocols such as SPI and I2C are also widely used in communications.
 
 ![UART Communication diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/UART_Communication.png)
 
-_Figure 5: UART Communication[6]._
+_Figure 5: UART Communication [6]._
 
 - SPI is also a synchronous serial communication protocol, SPI is also a synchronous serial communication protocol, typically involving a master-slave configuration with one master device controlling multiple slave devices.
 
 ![SPI Communication Diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/SPI_Communication.png)
 
-_Figure 6: SPI Communication[6]._
+_Figure 6: SPI Communication [6]._
 
 - I2C: I2C is also a synchronous serial communication protocol with multiple master devices controlling multiple slave devices.
 
 ![I2C Communication Diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/i2C_Communication.png)
 
-_Figure 7: I2C Communication[6]._
+_Figure 7: I2C Communication [6]._
 
 ## Number of Pins
 - UART: Typically requires two pins for communication. One for transmitting (TX) and one for receiving (RX).
