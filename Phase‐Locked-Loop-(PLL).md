@@ -16,17 +16,17 @@ Figure 1: Basic PLL Structure [2]
 
 A basic PLL structure consists of three main building blocks in a negative feedback loop: a phase detector (PD), a low pass filter (LPF), and a voltage controlled oscillator (VCO). 
 
-A. Phase Detector
+## A. Phase Detector
 
 A phase detector (PD) compares the phase of the PLL input signal with the phase of the output signal and generates an error signal. One simple example of a phase detector is an exclusive OR (XOR) gate [2]. As seen in Figure 2, when there is a nonzero phase or frequency difference (input and output signals are not equal for a certain period of time), the output of the XOR gate is high. This XOR gate PD detects errors on both the rising and falling edges of the signals; other PD circuits may detect only rising or only falling edge errors.
 
 Figure 2: XOR Gate Phase Detector [2]
 
-B. Low Pass Filter
+## B. Low Pass Filter
 
 The average voltage of the phase detector output is linearly proportional to the phase difference between the PLL input and output [2]. This average phase error value must be extracted to control the generation of the output frequency. A low pass filter (LPF) is used after the PD to obtain the DC component of the PD output and remove any high frequency noise present.
 
-C. Voltage Controlled Oscillator
+## C. Voltage Controlled Oscillator
 
 A voltage controlled oscillator (VCO) is an oscillator that generates a signal whose frequency is proportional to a control voltage. In a PLL, this control voltage is the filtered phase detector output from the LPF.
 
@@ -41,7 +41,7 @@ Figure 4: Response of PLL to Frequency Error [2]
 
 Phase-locked loops serve to synchronize an internal oscillator to a reference signal, forcing the two to have the same frequency and phase [7]. This avoids the problem of a noisy reference signal causing local amplitude and phase corruption, and is therefore useful in a wide variety of systems which extract or synthesize signals, such as modulators and demodulators, oscillators, synthesizers, and clock signal recovery circuits. Some specific circuits are discussed below.
 
-A. Frequency Multiplication
+## A. Frequency Multiplication
 
 A phase-locked loop can serve as a frequency synthesizer that generates a high frequency output from a low frequency reference signal. This is often used in microprocessors and has multiple benefits. The cost is generally lower than directly using a high-frequency oscillator component, multiple frequencies can be obtained from one circuit by changing the multiplication factor, and the signal produced is as precise and stable over time and temperature as the reference signal [7].
 
@@ -49,25 +49,25 @@ The system is constructed by adding a frequency divider in the negative feedback
 
 Figure 5: PLL with Frequency Divider [1]
 
-B. Demodulation of Amplitude-Modulated Signals
+## B. Demodulation of Amplitude-Modulated Signals
 
 One method of demodulating amplitude-modulated (AM) signals is using a system based on a phase locked loop. An additional phase shifter, phase detector, and output filter are added to the original system (Figure 6). This method produces better results than a classic envelope detector, but has higher complexity and cost, so it is not used in most commercial AM radios [8].
 
 Figure 6: AM Demodulator [8]
 
-C. Demodulation of BPSK Signals
+## C. Demodulation of BPSK Signals
 
 Binary phase shift keying (BPSK) is a type of modulation used in transmission of digital information. The data signal is constructed so that the BPSK signal will have no carrier component at the frequency of a sinusoidal carrier. Therefore, demodulation of the BPSK signal requires a sinusoid with the same phase as the carrier signal [8]. Such a demodulator can be constructed with a squaring loop in which the phase-locked loop acts like a narrowband filter (Figure 7).
 
 Figure 7: Squaring Loop Data Demodulator [8]
 
-D. Phase-Locked Receivers
+## D. Phase-Locked Receivers
 
 The Doppler effect causes the frequency of waves to shift based on relative motion of the observer and the source of the wave. A Doppler-shifted signal has an uncertain amount of Doppler shift, causing an uncertainty in signal frequency. One solution to this issue that also produces low noise is a phase-locked receiver, which unlike other methods that utilize a wide bandwidth receiver, can use a bandwidth comparable to that of the signal. Phase-locked receivers are widely used in satellite applications [8].
 
 Figure 8: Phase-Locked Receiver [8]
 
-V. References
+# V. References
 
 [1] I. Collins, "Phase-Locked Loop (PLL) Fundamentals," Analog Dialogue, vol. 52, July 2018. [Online]. Available: https://www.analog.com/media/en/analog-dialogue/volume-52/number-3/phase-locked-loop-pll-fundamentals.pdf
 
