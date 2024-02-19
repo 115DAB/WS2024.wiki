@@ -85,18 +85,18 @@ Figure 8: Phase-Locked Receiver [8]
 
 # V. References
 
-[1] I. Collins, "Phase-Locked Loop (PLL) Fundamentals," Analog Dialogue, vol. 52, July 2018. [Online]. Available: https://www.analog.com/media/en/analog-dialogue/volume-52/number-3/phase-locked-loop-pll-fundamentals.pdf
+[1] I. Collins, "Phase-Locked Loop (PLL) Fundamentals," *Analog Dialogue*, vol. 52, July 2018. [Online]. Available: https://www.analog.com/media/en/analog-dialogue/volume-52/number-3/phase-locked-loop-pll-fundamentals.pdf
 
-[2] B. Razavi, “Phase-Locked Loops,” in Design of Analog CMOS Integrated Circuits, 2nd ed, New York, NY: McGraw-Hill Education, 2017, pp. 651–689 
+[2] B. Razavi, “Phase-Locked Loops,” in *Design of Analog CMOS Integrated Circuits*, 2nd ed, New York, NY: McGraw-Hill Education, 2017, pp. 651–689 
 
 [3] “First Phase-Locked Loop IC,” ISSCC 50th Anniversary Virtual Museum, Lewes, DE: IEEE International Solid-State Circuits Conference, 2003. [Online]. Available: https://sscs.ieee.org/images/files/aboutus/history/ISSCC50/communications/communications_7.pdf
 
-[4] D. R. Stephens, “The Early History of Phase-Locked Loops,” in Phase-Locked Loops for Wireless Communications: Digital and Analog Implementation, New York, NY: Springer Science & Business Media, 1998, pp. 1-8.
+[4] D. R. Stephens, “The Early History of Phase-Locked Loops,” in *Phase-Locked Loops for Wireless Communications: Digital and Analog Implementation*, New York, NY: Springer Science & Business Media, 1998, pp. 1-8.
 
 [5] A. Grebene and H. Camenzind, "Phase locking as a new approach for tuned integrated circuits," 1969 IEEE International Solid-State Circuits Conference. Digest of Technical Papers, Philadelphia, PA, 1969, pp. 100-101.
 
-[6] W. C. Lindsey and Chak Ming Chie, "A survey of digital phase-locked loops," in Proceedings of the IEEE, vol. 69, no. 4, 1981, pp. 410-431.
+[6] W. C. Lindsey and Chak Ming Chie, "A survey of digital phase-locked loops," in *Proceedings of the IEEE*, vol. 69, no. 4, 1981, pp. 410-431.
 
-[7] R. Keim, Understanding PLL Applications: Frequency Multiplication. All About Circuits, 2018. [Online]. Available: https://www.allaboutcircuits.com/technical-articles/understanding-pll-applications-frequency-multiplication/ 
+[7] R. Keim, *Understanding PLL Applications: Frequency Multiplication*. All About Circuits, 2018. [Online]. Available: https://www.allaboutcircuits.com/technical-articles/understanding-pll-applications-frequency-multiplication/ 
 
-[8] J. L. Stensby, Phase-Locked Loops: Theory and Applications, Boca Raton, FL: CRC Press, 1997, pp. 3–10.
+[8] J. L. Stensby, *Phase-Locked Loops: Theory and Applications*, Boca Raton, FL: CRC Press, 1997, pp. 3–10.
