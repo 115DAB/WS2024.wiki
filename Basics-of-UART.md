@@ -15,8 +15,10 @@ To communicate legitimately, UART needs the three blocks: timekeeping, transmitt
 
 _Figure 2: Block diagram of a UART IC [5]._
 
+
 ## Clocks
 Timekeeping is an important part of UART communication as the data line switches between logic 1 and logic 0’s to indicate the 1 and 0 bit. To read the input and write to output correctly, we need clocks to decide the time to read and write data. From the fastest system clock given by the processor, UART’s clock generator generates a sample clock and a transmit (baud rate) clock. The sample clock is usually 3,8, or 16 times faster than the transmit clock [5].
+
 
 ## Data Transmit
 To write data to the TX pin, the processor loads the bytes into a FIFO (first in, first out) transmit buffer register. The transmit register performs a parallel to serial conversion and loads serial data into a shift register. In every transmit clock cycle received, the shift register shifts out one bit stored, creating a serial data stream. The buffer register refills the shift register automatically, and the transmit logic sends a TX empty flag to the processor when the buffer is empty, indicating the data writing is complete [5].
