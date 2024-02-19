@@ -14,7 +14,9 @@ In 1969, American electronics manufacturer Signetics Corporation developed an in
 
 # III. Structure
 
-<p align="center"> 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/c81896a5-5065-41a1-a07b-439a3e37ae9d>
+<p align="center">
 Figure 1: Basic PLL Structure [2]
 </p>
 
@@ -24,7 +26,9 @@ A basic PLL structure consists of three main building blocks in a negative feedb
 
 A phase detector (PD) compares the phase of the PLL input signal with the phase of the output signal and generates an error signal. One simple example of a phase detector is an exclusive OR (XOR) gate [2]. As seen in Figure 2, when there is a nonzero phase or frequency difference (input and output signals are not equal for a certain period of time), the output of the XOR gate is high. This XOR gate PD detects errors on both the rising and falling edges of the signals; other PD circuits may detect only rising or only falling edge errors.
 
-<p align="center"> 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/c142bb22-8dd3-478b-aaaa-7d294486980f>
+<p align="center">
 Figure 2: XOR Gate Phase Detector [2]
 </p>
 
@@ -36,14 +40,17 @@ The average voltage of the phase detector output is linearly proportional to the
 
 A voltage controlled oscillator (VCO) is an oscillator that generates a signal whose frequency is proportional to a control voltage. In a PLL, this control voltage is the filtered phase detector output from the LPF.
 
-
-<p align="center"> 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/bc86f17a-c1e9-4e79-8ba9-23e4bc005e70>
+<p align="center">
 Figure 3: Response of PLL to Phase Error [2]
 </p>
 
 When there is a phase difference between the PLL input and output signals, the average of the PD output increases, which increases the VCO control voltage after some delay. This causes the frequency of the VCO to become higher than the input signal, which gradually reduces the phase error (Figure 3). After a certain period of time, the output phase syncs up with the input phase, the PD output average decreases, and the VCO frequency will lower back to the input frequency. A similar process occurs if there is a frequency difference between the PLL input and output signals (Figure 4).
 
-<p align="center"> 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/93a19b56-86a5-4fa6-a2c6-fc065ecc8797>
+<p align="center">
 Figure 4: Response of PLL to Frequency Error [2]
 </p>
 
@@ -57,7 +64,9 @@ A phase-locked loop can serve as a frequency synthesizer that generates a high f
 
 The system is constructed by adding a frequency divider in the negative feedback path (Figure 5), functioning similarly to an op-amp based non inverting amplifier. If the frequency divider reduces the PLL output frequency by a factor of N, the PLL feedback response will produce an output frequency that is N times higher than the input reference frequency. In most applications, the reference signal is driven by a crystal oscillator, which has low noise. Therefore the system can generate a wide range of frequencies that are multiples of the original frequency, while also maintaining good stability [7].
 
-<p align="center"> 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/2671a79a-2e4b-4ce1-a317-33fd2b55deba>
+<p align="center">
 Figure 5: PLL with Frequency Divider [1]
 </p>
 
