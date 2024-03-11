@@ -108,7 +108,7 @@ Figure 8: Phase-Locked Receiver [8]
 
 [3] “First Phase-Locked Loop IC,” ISSCC 50th Anniversary Virtual Museum, Lewes, DE: IEEE International Solid-State Circuits Conference, 2003. [Online]. Available: https://sscs.ieee.org/images/files/aboutus/history/ISSCC50/communications/communications_7.pdf
 
-[4] D. R. Stephens, “The Early History of Phase-Locked Loops,” in *Phase-Locked Loops for Wireless Communications: Digital and Analog Implementation*, New York, NY: Springer Science & Business Media, 1998, pp. 1-8.
+[4] D. R. Stephens, “The Early History of Phase-Locked Loops,” in *Phase-Locked Loops for Wireless Communications: Digital and Analog Implementation*, New York, NY: Springer Science & Business Media, 1998, pp. 1-8, doi: 10.1007/978-1-4615-5717-3.
 
 [5] A. Grebene and H. Camenzind, "Phase locking as a new approach for tuned integrated circuits," 1969 IEEE International Solid-State Circuits Conference. Digest of Technical Papers, Philadelphia, PA, 1969, pp. 100-101, doi: 10.1109/ISSCC.1969.1154749.
 
