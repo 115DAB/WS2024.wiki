@@ -110,9 +110,9 @@ Figure 8: Phase-Locked Receiver [8]
 
 [4] D. R. Stephens, “The Early History of Phase-Locked Loops,” in *Phase-Locked Loops for Wireless Communications: Digital and Analog Implementation*, New York, NY: Springer Science & Business Media, 1998, pp. 1-8.
 
-[5] A. Grebene and H. Camenzind, "Phase locking as a new approach for tuned integrated circuits," 1969 IEEE International Solid-State Circuits Conference. Digest of Technical Papers, Philadelphia, PA, 1969, pp. 100-101.
+[5] A. Grebene and H. Camenzind, "Phase locking as a new approach for tuned integrated circuits," 1969 IEEE International Solid-State Circuits Conference. Digest of Technical Papers, Philadelphia, PA, 1969, pp. 100-101, doi: 10.1109/ISSCC.1969.1154749.
 
-[6] W. C. Lindsey and Chak Ming Chie, "A survey of digital phase-locked loops," in *Proceedings of the IEEE*, vol. 69, no. 4, 1981, pp. 410-431.
+[6] W. C. Lindsey and Chak Ming Chie, "A survey of digital phase-locked loops," in *Proceedings of the IEEE*, vol. 69, no. 4, 1981, pp. 410-431, doi: 10.1109/PROC.1981.11986.
 
 [7] R. Keim, *Understanding PLL Applications: Frequency Multiplication*. All About Circuits, 2018. [Online]. Available: https://www.allaboutcircuits.com/technical-articles/understanding-pll-applications-frequency-multiplication/ 
 
