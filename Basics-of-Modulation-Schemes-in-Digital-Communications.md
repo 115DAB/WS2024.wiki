@@ -100,7 +100,7 @@ Fig. 12 Digital Communications System Diagram [6]
 
 [2] “Application Note AN-005: Understanding Constellation Diagrams and How They Are Used,” NuWaves Engineering, [Online]. Available: https://nuwaves.com/wp-content/uploads/AN-005-Constellation-Diagrams-and-How-They-Are-Used1.pdf
 
-[3] CadenceSystems, “Types of Digital Modulation.” Cadence Resources [Online]. Available: https://resources.system-analysis.cadence.com/blog/msa2021-types-of-digital-modulation 
+[3] CadenceSystems, “Types of Digital Modulation.” Cadence Resources, [Online]. Available: https://resources.system-analysis.cadence.com/blog/msa2021-types-of-digital-modulation 
 
 [4] Z. Xia, “What is QAM?,” Huawei, [Online]. Available: https://info.support.huawei.com/info-finder/encyclopedia/en/QAM.html
 
