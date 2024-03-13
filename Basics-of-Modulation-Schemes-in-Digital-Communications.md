@@ -21,22 +21,22 @@ In amplitude shift keying (ASK), the amplitude of the message waveform is modifi
  
 Another form of amplitude modulation is pulse width modulation (PWM) and pulse position modulation (PPM), which vary the signal amplitude at various points in the signal period to create pulses. PPM specifically generates period uniform pulses in positions determined by the comparison of the message signal to a sawtooth generator. This works well with low-power and limited systems that need basic communications.
 
-![](https://pysdr.org/_images/ask_set.png)
-Fig. 3 Example of ASK Constellation Diagram [3]
+![](https://media.geeksforgeeks.org/wp-content/uploads/20231116155930/Amplitude-Shift-Keying.png)
+Fig. 3 Example of ASK Diagram [3]
 
 ### Phase Shift Keying (PSK)
 For Phase Shift Keying (PSK), specific phases of the message waveform are assigned a symbol. These M symbols are typically distributed evenly through 360 degrees and can be represented by an M-PSK constellation. Using phase to carry information has the advantage of not relying as heavily on signal strength, unlike an M-ASK modulation scheme that depends entirely on signal strength. Instead, PSK modulation has the disadvantage of phase delay error where significant phase changes caused by the environment of the signal can result in significant errors in the received bits. This is further exacerbated as the number of symbols increases, reducing the margin of error in phase. One way to correct for this is to use phase information of the carrier wave but differing frequencies may result in different phase delays.
 
-![](https://i0.wp.com/www.gaussianwaves.com/gaussianwaves/wp-content/uploads/2020/07/MPSK-signal-space-constellations.png?w=883&ssl=1)
-Fig. 4 Example of PSK Constellation Diagram [4]
+![](https://static.wikia.nocookie.net/bmet/images/7/7a/100_unit4fig7_phase_shift_key.gif/revision/latest?cb=20090720000517)
+Fig. 4 Example of PSK Diagram [4]
 
 ### Quadrature Amplitude Modulation (QAM)
 As the number of bits per symbol increases, the number of symbols necessary increases exponentially. As a result, using M-ASK or M-PSK modulation schemes alone will cause energy usage to also climb exponentially to maintain the same accuracy. One potential solution is to combine the two using Quadrature Amplitude Modulation (QAM), in which two orthogonal waveforms with varying amplitudes are used to key in different symbols. In this configuration, the constellation’s points are arranged in a square. Using M-QAM allows many more symbols to fit into a constellation as, rather than having a fixed phase or a fixed amplitude, both can be modified to reduce the constellation size and therefore average symbol power. On the other hand, this increases device complexity and subsequently cost.
 
 Amplitude-Phase Shift-Keying (APSK) is a similar modulation scheme that works nearly the same as QAM, with a difference in how the constellation is arranged. Rather than symbols being arranged in a square grid, symbols are arranged in a polar grid that can situationally reduce energy consumption. An additional disadvantage over QAM is that scaling up the number of symbols runs into many of the same overcrowding issues that PSK runs into.
 
-![](https://i0.wp.com/www.gaussianwaves.com/gaussianwaves/wp-content/uploads/2019/06/Signal-space-constellations-for-16-QAM-and-64-QAM.png?w=946&ssl=1)
-Fig. 5 Example of QAM Constellation Diagram [5]
+![](https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-319-41202-3_5/MediaObjects/327035_1_En_5_Fig1_HTML.gif)
+Fig. 5 Example of Frequency Diagram [5]
 
 ### Frequency Shift Keying (FSK)
 An alternative to using ASK or PSK modulation techniques is frequency modulation, which assigns a symbol to different signal frequency offsets. This has the advantage of complete signal orthogonality for improved accuracy, provided the frequency shifting is accurate and far apart enough for signals to not overlap in the frequency domain due to noise. In addition, amplitude and phase are irrelevant to receive information, so long as the signal is strong enough to be read. On the other hand, device complexity also increases to accommodate for the frequency switching and the higher signal frequencies typically reduce the range of the signals as real life signals decay proportional to frequency.
