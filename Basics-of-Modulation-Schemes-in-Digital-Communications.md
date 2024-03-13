@@ -5,15 +5,15 @@ _Group 9: Christopher Jayadi, David Feng_
 
 Fig. 1 Communications Graphic [1]
 
-## I. Introduction
+## Introduction
 
 Knowledge today is accessible from no further than the nearest device, but have you ever wondered how your devices manage to access information online so effortlessly? We often take this for granted but it’s incredible how we’ve engineered communications with the capability to transmit vast amounts of data across vast distances without any loss of information. A modulation scheme, or the method we use to organize data for transmission, is one key factor in our ability to transmit information.
 
-## II. Background on Bits and Symbols
+## Background on Bits and Symbols
 
 Before diving into the various types of modulation schemes, it is important to first understand how data is stored on devices. Information is encoded in bits, with each bit’s value stored as a 0 or 1. The more bits sent, the more information available. In communications, m bits are typically organized into 2m symbols, with each symbol represented by a waveform. In an ideal world, sending information is errorless and instantaneous, but in reality, signal interference comes into play and messes with the electromagnetic waves that carry the information over time. This is where the need for modulation schemes comes in. By assigning a symbol to different waveforms, we can increase bitrate by a factor of “m” to send more information without increasing the frequency of the waveforms, which can be costly and is often subject to regulation [2].
 
-## III. Overview of Various Modulation Schemes
+## Overview of Various Modulation Schemes
 
 When designing waveforms for modulation schemes, a carrier wave is modulated to encode information. The carrier wave is typically set at a high frequency for a high symbol rate and combined with a message waveform for information; this message waveform is the target of a modulation scheme. The three main ways to encode information into the message waveform are through modifying amplitude, phase, and frequency, with representations in the time domain similar to Figure 2.
 
@@ -27,7 +27,7 @@ The most basic digital modulation schemes are called Amplitude Shift Keying (ASK
 
 Fig. 3 Reading a Constellation Diagram [4]
 
-### A. Amplitude Shift Keying
+### Amplitude Shift Keying
 In amplitude shift keying (ASK), the amplitude of the message waveform is modified to carry information with a symbol assigned to each waveform. To represent binary signals, a digital “1” can be represented as maximum amplitude, while “0” can be represented as minimum amplitude. This can be implemented by turning the signal on and off like morse code, known as on-off keying, with the disadvantage of putting stress on the systems and inducing noise in the signal. Typically, a continuous signal is modulated in amplitude to mimic this effect, known as modulation, which can be seen in Figure 4.
 
 ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCaU2bXiIeR4V8poKCVLbEtW3bQ3eWJ3PhXWLEkiRT0a7nZdEq)
@@ -40,7 +40,7 @@ This effect can be replicated to more than two levels of amplitude for M symbols
 
 Fig. 5 Examples of ASK Constellation Diagrams [6]
 
-### B. Phase Shift Keying
+### Phase Shift Keying
 For Phase Shift Keying (PSK), specific phases of the message waveform are assigned a symbol. These M symbols are typically distributed evenly through 360 degrees and can be represented by an M-PSK constellation. Using phase to carry information as seen in Figure 6 has the advantage of not relying as heavily on signal strength, unlike an M-ASK modulation scheme that depends entirely on signal strength. 
 
 ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_yn1ZPuDhlsHXZ8V5wHlotL3bMia3DzfYr6b03OlRfl9hiRsS)
@@ -55,7 +55,7 @@ Fig. 7 Examples of PSK Constellation Diagram [6]
 
 Compared to ASK modulation, PSK has a better error rate as the number of symbols goes up for a similar level of system complexity, but phase changes are much more unpredictable making PSK more suitable for longer distances or high-speed but low-accuracy applications with significant error checking capabilities.
 
-### C. Quadrature Amplitude Modulation
+### Quadrature Amplitude Modulation
 As the number of bits per symbol increases, the number of symbols necessary increases exponentially. As a result, using M-ASK or M-PSK modulation schemes alone will cause energy usage to also climb exponentially to maintain the same accuracy. One potential solution is to combine the two using Quadrature Amplitude Modulation (QAM), in which two orthogonal waveforms with varying amplitudes are combined to key in different symbols as in Figure 8. 
 
 ![](https://download.huawei.com/mdl/image/download?uuid=aad3f3bb768240589c337388cff213b8)
@@ -74,7 +74,7 @@ Similar to QAM is Amplitude-Phase Shift-Keying (APSK), with a difference in how 
 
 Fig 10. Example of APSK Constellation Diagram [3]
 
-### D. Frequency Shift Keying
+### Frequency Shift Keying
 An alternative to using ASK, PSK, or a combination of these modulation techniques is Frequency Shift Keying (FSK), which assigns symbols to frequency offsets relative to a carrier signal’s frequency like in Figure 11.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpw2rBTPVnOuEm50HW5V3dLcRCJBTCuTuhhwtOat56VWQX88_t)
@@ -83,11 +83,11 @@ Fig. 11 FSK Signal in Time Domain [5]
 
 This has the advantage of complete signal orthogonality for improved accuracy equivalent to having an additional dimension in a constellation diagram for every signal, provided that the frequency shifting is accurate and far apart enough for signals to not overlap in the frequency domain due to noise. In addition, amplitude and phase are irrelevant to receive information as long as the signal is strong enough to be read, reducing reliance on signal accuracy at range. On the other hand, compared to ASK or PSK, device complexity increases to accommodate for the frequency switching and the higher signal frequencies typically reduce the range of the signals as real signals decay proportional to frequency. On top of this, heavy governmental regulations on signal frequency limits modulation to narrow frequency ranges, increasing noise from other devices and further increasing hardware costs to reduce the effects of noise on narrower frequency offsets. This makes FSK suitable for applications needing high data rates and low error rates with little concern for costs on transmission end, such as in FM radio stations.
 
-## IV. Metrics to Compare Modulation Schemes
+## Metrics to Compare Modulation Schemes
 
 When considering which modulation scheme is best suited for a device, it is important to have some objective measures for comparison. One critical parameter is the bitrate required for an application given the maximum frequency and bits per symbol that the processing hardware can handle. Minimizing bit error probability is also important for operation, tying into the energy consumption per bit transmitted and the spacing between symbols. Overall, the stronger the signal, the less likely noise will change a symbol, which translates to more power required. On top of this, more complex modulation schemes will require more complex hardware to handle the processing. When it comes to choosing the correct modulation scheme for an application, it boils down to tradeoffs between power consumption, error rates, transfer rates, and complexity, not to mention the strict regulations on wireless modes of communication.
 
-## V. Conclusion and Future Outlooks of Communication Systems
+## Conclusion and Future Outlooks of Communication Systems
 
 When looking at the overall implementation of a communications system, modulation schemes make up only a small portion of what makes communication possible. There are many more considerations beyond modulation schemes necessary for communications, such as encoding extra bits for error detection, the channels used for communications, and even the circuitry used to actualize the modulation scheme itself. Despite being a small fraction of the entire system, modulation schemes are essential for information to be received accurately at a low cost in a timely manner, as seen in Figure 12 and [7]. The possibilities for new and improved modulation schemes are limitless and give us access to exponentially increasing data transfer rates such as 9.6 Gbps speeds through Wi-Fi 6’s 1024-QAM scheme, 46.1 Gbps speeds through Wi-Fi 7’s 4096-QAM scheme, and even faster speeds in the upcoming generations using even more sophisticated modulation schemes combining FSK modulation as described in [8].
 
