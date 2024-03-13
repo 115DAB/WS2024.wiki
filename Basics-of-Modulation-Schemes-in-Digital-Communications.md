@@ -100,13 +100,13 @@ Fig. 12 Digital Communications System Diagram [6]
 
 [2] “Application Note AN-005: Understanding Constellation Diagrams and How They Are Used,” NuWaves Engineering, [Online]. Available: https://nuwaves.com/wp-content/uploads/AN-005-Constellation-Diagrams-and-How-They-Are-Used1.pdf
 
-[3] CadenceSystems, “Types of Digital Modulation.” Cadence Resources [Online]. Available (Images): https://resources.system-analysis.cadence.com/blog/msa2021-types-of-digital-modulation 
+[3] CadenceSystems, “Types of Digital Modulation.” Cadence Resources [Online]. Available: https://resources.system-analysis.cadence.com/blog/msa2021-types-of-digital-modulation 
 
-[4] Z. Xia, “What is QAM?,” Huawei, [Online]. Available (Images): https://info.support.huawei.com/info-finder/encyclopedia/en/QAM.html
+[4] Z. Xia, “What is QAM?,” Huawei, [Online]. Available: https://info.support.huawei.com/info-finder/encyclopedia/en/QAM.html
 
-[5] S. Faruque, “Free Space Laser Communication with Ambient Light Compensation,” SpringerNature, [Online]. Available (Images): https://link.springer.com/chapter/10.1007/978-3-030-57484-0_9
+[5] S. Faruque, “Free Space Laser Communication with Ambient Light Compensation,” SpringerNature, [Online]. Available: https://link.springer.com/chapter/10.1007/978-3-030-57484-0_9
 
-[6] M. Lichtman, “A guide to SDR and DSP using python,” PySDR, [Online]. Available (Images): https://pysdr.org/content/digital_modulation.html
+[6] M. Lichtman, “A guide to SDR and DSP using python,” PySDR, [Online]. Available: https://pysdr.org/content/digital_modulation.html
 
 [7] S. Jena, “Difference between Analog and Digital Communication,” GeeksForGeeks, [Online]. Available: https://www.geeksforgeeks.org/difference-between-analog-communication-and-digital-communication/. 
 
