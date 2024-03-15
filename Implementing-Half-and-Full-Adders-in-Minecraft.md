@@ -56,7 +56,9 @@ In Minecraft, wires are represented with redstone dust, inputs can be represente
 Figure 10[5]
 
 
-An XOR gate is shown in Figure 7. First note that both inputs (gray levers) are at zero, and that the output is zero, which mimics the functionality of an XOR gate. When both red stone torches are on, the output will light up red. When it is off it will be dull and just look like a stick. When the two torches are turned on on top of the first orange structure they prevent the current from flowing to the output by the middle torch. Once one output is turned to be the opposite of the other, the torch on top and on the side of the first section will turn off and the middle torch will turn on, which will ignite one of the torches on the last blocks and send an output of 1. Now we add in the AND gate which can be seen below the XOR gate.
+An XOR gate is shown in Figure 10. Here’s how it works. Each switch controls a pair of redstone torches on the left. On top, the wiring of the 2 torches creates an AND gate. It controls the middle redstone torch therefore creating a NAND gate. The output of that NAND gate is AND with the input from the lever. These 2 outputs are then inverted with the redstone torches on the right and then AND together to create the output. 
+Figure 9 shows an example when both inputs on the left are 0. The redstone torches on the left are on which makes the central torch off. The AND creates 2 paths to the torches on the right that are on. The torches on the right invert the input and add to output 0. Now we add in the AND gate which can be seen below the XOR gate. The AND operation is performed by connecting the 2 inputs together through wires. There are some redstone torches to invert the input. Together, these 2 make our SUM and CARRY outputs and completes our half adder. 
+
 
 ![2016-08-26_16 02 52](https://github.com/115DAB/WS2024/assets/108237072/ee911e82-49df-4f02-91ec-f7f8dfc2b74a)
 Figure 11[5]
@@ -70,6 +72,9 @@ Adders are the foundation of all of digital and binary computing. We cover the m
 [3] Figure 5 [CMOS - Wikipedia](https://en.wikipedia.org/wiki/CMOS)
 [4] [CMOS Logic Gates Explained - ALL ABOUT ELECTRONICS](https://www.allaboutelectronics.org/cmos-logic-gates-explained/) Figure 6  
 [5] Figure  7,8: [Minecraft redstone – Part 10: Half and Full Adders – Bermotech](https://www.bermotech.com/minecraft-redstone-part-10-half-and-full-adders/) 
+[6] [Digital Design: A Systems Approach](https://books.google.com/books/about/Digital_Design.html?id=WLoHOG0MhbIC)
+[7] [Digital logic and computer design](https://archive.org/details/digitallogiccomp00mano/page/118/mode/2up)
+[8] [Digital Vlsi Design](https://books.google.com/books?id=Gr023E8Kd5QC&dq=adder+summer+circuit&pg=PA321#v=onepage&q=adder%20summer%20circuit&f=false)
 
 
 
