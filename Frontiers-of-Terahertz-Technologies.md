@@ -61,50 +61,12 @@ SiGe BiCMOS and Silicon CMOS technologies [4].
 ## III. APPLICATION AND LIMITATION IN WIRELESS
 COMMUNICATIONS
 
-As the use of electronic devices expands so will demands for
-increasing data rates. Since more users are occupying frequen-
-cies in modern networks, the amount of available frequencies
-must grow. Wider bandwidths resulting from tapping into
-frequencies in the terahertz gap can theoretically alleviate these
-demands and open up possibilities beyond state-of-the-art 5G
-networks [5]. Moving the operational frequency band to the
-untouched terahertz band can also increase data transmission
-significantly to at least 1TB per second and achieve the speed
-and power required of a wireless network to support fully
-autonomous systems or applications like holograms and multi-
-sense communication [2]. Operation at such high frequencies
-necessitate design considerations to ensure functional oper-
-ation. In order to curtail the increased noise and distortion
-resulting from wide bandwidth communications systems, high
-carrier frequencies are used in terahertz technologies. Many
-silicon technologies needed at the transmitter and receiver of
-wireless communication networks cannot be scaled to properly
-operate at those high frequencies, however SiGe BiCMOS has
-shown promise in achieving terahertz frequencies, as shown in
-Figure 1. Another concern is that of preserving signal power
-of terahertz waves during transmission. According to the
-Friis transmission equation, received signal power is inversely
-proportional to the square of the signal’s frequency and the
-communication range, or distance between the transmitter
-and the receiver. Higher frequency signals are also more
-susceptible atmospheric absorption and polarization mismatch
-between the transmitting and receiving antennas [4]. One pro-
-posed method of increasing signal power while still preserving
-communication range is increasing antenna gain by using
-directional antennas or beam-switching antennas [6]. Another
-design challenges facing terahertz technologies are the limita-
-tions of higher modulation schemes. Wide bandwidths offered
-by incorporating frequencies of the terahertz gap may be taken
-advantage of with higher modulation schemes such as 2048
-QAM, 4096 QAM in order to improve data rates. QAM mod-
-ulation schemes allow for compression of data by assigning
-data points to certain avaialable frequencies, amplitudes or
-phase shifts for optimal communication [7]. However, the data
-converters required to perform modulation and demodulation
-such as ADCs and DACs exhibit poor capabilities at high
-sampling rates required by proper modulation of terahertz
-waves and large power consumption at high frequencies [4].
+As the use of electronic devices expands so will demands for increasing data rates. Since more users are occupying frequencies in modern networks, the amount of available frequencies must grow. Terahertz technologies can operate at frequencies in the terahertz range and all sub-frequencies. With the ability to access additional frequencies unable to be previously accessed, terahertz technologies can alleviate frequency range limitations by broadening the bandwidth, or available frequencies for use. Wider bandwidths can theoretically alleviate demands and open up possibilities beyond state-of-the-art 5G networks\cite{Elayan2018}. This is because the additional high frequencies available to the network can decrease latency and increase download speeds, as frequency is directly proportional to wave speed. Moving the operational frequency band to the untouched terahertz band can also increase data transmission significantly to at least 1TB per second and achieve the speed and power required of a wireless network to support fully autonomous systems or applications like holograms and multi-sense communication \cite{HUANG2023}.
+Operation at such high frequencies necessitate design considerations to ensure functional operation. In order to curtail the increased noise and distortion resulting from wide bandwidth communications systems, high carrier frequencies are used in terahertz technologies. Many silicon technologies needed at the transmitter and receiver of wireless communication networks cannot be scaled to properly operate at those high frequencies, however SiGe BiCMOS has shown promise in achieving terahertz frequencies, as shown in Figure \ref{Fig:diffCMOS}. SiGe BiCMOS is a semiconductor technology made of a Silicon-Germanium alloy that merges bipolar junction and MOS transistor technologies that has the ability to integrate analog, RF and digital signals on a single chip \cite{Payam2021}. Another concern is that of preserving signal power of terahertz waves during transmission. According to the Friis transmission equation seen in (1), received signal power is inversely proportional to the square of the signal’s frequency and the communication range, or distance between the transmitter and the receiver. This formula quantifies the performance and directivity of a transmitting and receiving antenna pair, where $P_r$ and $P_t$ are the power at and into the receiving and transmitting antennas, $A_r$ and $A_t$ are the effective aperture areas of the receiving and transmitting antennas, $d$ is the distance between the antennas, and $\lambda$ is the wavelength of the radio frequency. 
 
+P_r/P_t = (A_r*A_t)(d^2*lambda^2)      (1)
+
+Higher frequency signals are also more susceptible atmospheric absorption and polarization mismatch between the transmitting and receiving antennas \cite{Payam2021}. One proposed method of increasing signal power while still preserving communication range is increasing antenna gain by using directional antennas or beam-switching antennas \cite{Naqvi2018}. Another design challenges facing terahertz technologies are the limitations of higher modulation schemes. Wide bandwidths offered by incorporating frequencies of the terahertz gap may be taken advantage of with higher modulation schemes such as 2048 QAM, 4096 QAM in order to improve data rates. QAM modulation schemes allow for compression of data by assigning data points to certain avaialable frequencies, amplitudes or phase shifts for optimal communication\cite{Besnoff2015}. However, the data converters required to perform modulation and demodulation such as Analog to Digital Converters (ADCs) and Digital to Analog Converters (DACs) exhibit poor capabilities at high sampling rates required by proper modulation of terahertz waves and large power consumption at high frequencies \cite{Payam2021}. 
 ## IV. APPLICATIONS IN IMAGING
 
 ![terahertzimages(1)](https://github.com/115DAB/WS2024/assets/46287252/554fabff-29b9-4e8c-9bb2-3e39a38d3ed9)
