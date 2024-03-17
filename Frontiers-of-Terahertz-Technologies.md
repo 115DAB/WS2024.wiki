@@ -155,7 +155,7 @@ applications, research and development continues to show its
 great promise across multiple disciplines that will improve all
 aspects of everyday life.
 
-**Word Count: 1214**
+**Word Count: 1650**
 
 ## REFERENCES
 [1] P. Sethy, S. Pratyush, R. Mishra, and S. Behera, “An introduction to
