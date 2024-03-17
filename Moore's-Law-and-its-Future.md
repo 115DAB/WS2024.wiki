@@ -54,7 +54,7 @@ As we push for more performance out of our devices, it is clear that Moore’s L
 
 [1] Charles E. Leiserson et al., “There’s plenty of room at the Top: What will drive computer performance after Moore’s law?”. Science 368, eaam9744 (2020). doi: 10.1126/science.aam9744
 
-[2] Shalf John. 2020. “The future of computing beyond Moore’s Law,” Phil. Trans. R. Soc. A. 37820190061. 20190061. http://doi.org/10.1098/rsta.2019.0061
+[2] Shalf John. 2020. “The future of computing beyond Moore’s Law,” Phil. Trans. R. Soc. A. 37820190061. 20190061. doi: 10.1098/rsta.2019.0061
 
 [3] S. Datta et al., "High mobility Si/SiGe strained channel MOS transistors with HfO/sub 2//TiN gate stack," IEEE International Electron Devices Meeting 2003, Washington, DC, USA, 2003, pp. 28.1.1-28.1.4, doi: 10.1109/IEDM.2003.1269365. 
 
