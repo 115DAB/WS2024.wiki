@@ -96,13 +96,11 @@ As one of the oldest but simplest communication protocols, UART is still an impo
 
 
 # References
-[1]	Eric Peňa and Mary Grace Legaspi, (2020, Dec) “UART: A Hardware Communication Protocol Understanding Universal Asynchronous Receiver/Transmitter”. Analog Dialogue Mag. [Online] Available: https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html  
+[1]	E. Peňa and M. G. Legaspi, (2020, Dec) “UART: A Hardware Communication Protocol Understanding Universal Asynchronous Receiver/Transmitter”. Analog Dialogue Mag. [Online] Available: https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html  
 
-[2]	[on-protocol.html](https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html)  
+[2]	IEEE Spectrum, (2017, Jun. 30). “Chip Hall of Fame: Western Digital WD1402A UART”. IEEE Spectrum. [Online]. Available: https://spectrum.ieee.org/chip-hall-of-fame-western-digital-wd1402a-uart 
 
-IEEE Spectrum, (2017, Jun. 30). “Chip Hall of Fame: Western Digital WD1402A UART”. IEEE Spectrum. [Online]. Available: https://spectrum.ieee.org/chip-hall-of-fame-western-digital-wd1402a-uart
-
-[3]	Hannes Siebeneicher, (2023 Nov. 01) “Universal Asynchronous Receiver-Transmitter (UART)”. Arduino Documentation. [Online]. Available: https://docs.arduino.cc/learn/communication/uart/ 
+[3]	H. Siebeneicher, (2023 Nov. 01) “Universal Asynchronous Receiver-Transmitter (UART)”. Arduino Documentation. [Online]. Available: https://docs.arduino.cc/learn/communication/uart/ 
 
 [4]	Texas Instruments, (2022, Dec. 21). “UART: Microcontroller Overview”. Texas Instruments. [Online]. Available: https://www.ti.com/video/6288225615001 
 
