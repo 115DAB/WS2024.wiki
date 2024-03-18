@@ -58,17 +58,11 @@ To end a packet, the data line is pulled up to high (1) for one or two clock cyc
 
 
 # Modern Applications
-UART’s popularity has been decreasing in recent years, with protocols such as SPI and I2C replacing it. Instead of communicating over a serial port, modern computers and peripherals now use USB and Ethernet. However, UART is still used in communication that requires lower-speed applications, because it is simple, low-cost, and easy to implement. 
-Communication in UART can be simplex (data sent in one direction), half-duplex (each side sends different data but one at a time), or full-duplex (both sides send data and receive data simultaneously). 
+UART’s popularity has been decreasing in recent years, with protocols such as SPI and I2C replacing it. Instead of communicating over a serial port, modern computers and peripherals now use USB and Ethernet. However, UART is still used in communication that requires lower-speed applications, because it is simple, low-cost, and easy to implement.  
 
+UART serves as a cornerstone in embedded systems, facilitating seamless communication between microcontrollers and peripheral devices. This protocol finds extensive application in various sensors, including GPS modules, temperature sensors, and speed sensors. Through UART, microcontrollers can effortlessly retrieve data from these sensors, ensuring reliable exchange and control of operations. The communication mode varies depending on the application: from simplex, where the microcontroller merely receives data, to half-duplex, where bidirectional communication is needed for command exchange, and full-duplex, allowing simultaneous data transmission between the microcontroller and peripherals. 
 
-## Common applications of UART
-- Serial Communication between Microcontrollers and Peripherals: UART is commonly used in embedded systems for communication between microcontrollers and peripheral devices such as sensors, displays, motors, and so on. It allows those devices to exchange data reliably over a simple connection.
-- Sensors: UART is also often used in sensors, such as GPS, temperature sensors, speed sensors, and so on. Microcontrollers can interface with those sensors using UART to read the output data and control their operations. 
-  - Simplex: If the microcontroller only reads data from the sensor and doesn’t send any commands back, it would be a simplex communication.
-  - Half-duplex: Some sensors require commands from the microcontroller, and it would be a Half-duplex communication
-  - Full-duplex: If the microcontroller and a peripheral device can transmit data simultaneously, it would be a Full-duplex communication.
-- Wireless Communications: UART can also be used in wireless communications, such as Bluetooth and Wi-Fi connections. Microcontrollers can communicate wirelessly with other devices by sending UART data and receiving data to transfer to other wireless devices. Wireless communication can be either Half-duplex or Full-duplex. For example, Bluetooth is typically Full-duplex, and radio frequency (RF) protocols are usually operating in Half-duplex. 
+Moreover, UART extends its utility into wireless realms, enabling wireless communication through protocols like Bluetooth and Wi-Fi. In wireless setups, microcontrollers utilize UART to transmit and receive data wirelessly, expanding the scope of connectivity. These wireless communications can adopt either half-duplex or full-duplex configurations, depending on the protocol employed. For instance, Bluetooth typically operates in full-duplex mode, while radio frequency (RF) protocols generally function in half-duplex, showcasing the versatility of UART in bridging the gap between embedded systems and wireless networks. 
 ![Examples of UART applications](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/UART_Applications.png)
 
 _Figure 4: UART application [7]._
