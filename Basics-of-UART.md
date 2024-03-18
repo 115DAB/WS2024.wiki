@@ -96,18 +96,20 @@ As one of the oldest but simplest communication protocols, UART is still an impo
 
 
 # References
-[1]	Eric Peňa and Mary Grace Legaspi, “UART: A Hardware Communication Protocol Understanding Universal Asynchronous Receiver/Transmitter”. https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html 
+[1]	Eric Peňa and Mary Grace Legaspi, (2020, Dec) “UART: A Hardware Communication Protocol Understanding Universal Asynchronous Receiver/Transmitter”. Analog Dialogue Mag. [Online] Available: https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html  
 
-[2]	IEEE Spectrum, “Chip Hall of Fame: Western Digital WD1402A UART. Freeing processors from doing the grunt work of communications accelerated the connected world”. https://spectrum.ieee.org/chip-hall-of-fame-western-digital-wd1402a-uart
+[2]	[on-protocol.html](https://www.analog.com/en/resources/analog-dialogue/articles/uart-a-hardware-communication-protocol.html)  
 
-[3]	Arduino Documentation, “Universal Asynchronous Receiver-Transmitter (UART)”. https://docs.arduino.cc/learn/communication/uart/
+IEEE Spectrum, (2017, Jun. 30). “Chip Hall of Fame: Western Digital WD1402A UART”. IEEE Spectrum. [Online]. Available: https://spectrum.ieee.org/chip-hall-of-fame-western-digital-wd1402a-uart
 
-[4]	R&S® Essentials, “Understanding UART”. https://www.rohde-schwarz.com/us/products/test-and-measurement/essentials-test-equipment/digital-oscilloscopes/understanding-uart_254524.html 
+[3]	Hannes Siebeneicher, (2023 Nov. 01) “Universal Asynchronous Receiver-Transmitter (UART)”. Arduino Documentation. [Online]. Available: https://docs.arduino.cc/learn/communication/uart/ 
 
-[5]	Texas Instruments, “UART: Microcontroller Overview”. https://www.ti.com/video/6288225615001
+[4]	Texas Instruments, (2022, Dec. 21). “UART: Microcontroller Overview”. Texas Instruments. [Online]. Available: https://www.ti.com/video/6288225615001 
 
-[6]	NextPCB, “SPI vs. I2C vs. UART: Differences Between These Communication Interfaces”. https://www.nextpcb.com/blog/spi-i2c-uart 
+[5]	NextPCB, “SPI vs. I2C vs. UART: Differences Between These Communication Interfaces”. [Online]. Available: https://www.nextpcb.com/blog/spi-i2c-uart  
 
-[7]	Anusha, “Basics of UART communication”. https://www.electronicshub.org/basics-uart-communication/
+[6]	Anusha, (2017, Jun. 17) “Basics of UART communication”. Electronics Hub. [Online]. Available: https://www.electronicshub.org/basics-uart-communication/ 
+
+[7]	U. Nanda and S. K. Pattnaik, "Universal Asynchronous Receiver and Transmitter (UART),", in 2016 3rd International Conference on Advanced Computing and Communication Systems (ICACCS), Coimbatore, India, 2016, pp. 1-5, doi: 10.1109/ICACCS.2016.7586376. 8
 
 
