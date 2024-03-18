@@ -69,17 +69,16 @@ _Figure 4: UART application [7]._
 
 
 # Comparison Between Protocols
-Some other protocols such as SPI and I2C are also widely used in communications. Each of them has some similarities and differences between each other. 
+Some other serial protocols such as SPI and I2C are also widely used in communications. Each of them has some similarities and differences between each other, providing advantages in different aspects such as difficulty in system design, hardware complexity, and transmission speed. 
 
+UART's simplicity and low hardware requirements make it easy to implement and suitable for straightforward microcontroller-peripheral device communication. For instance, UART is commonly used in GPS modules for data exchange between the module and the microcontroller. However, its relatively slower data transfer rates (230 Kbps to 460 Kbps) may limit its application in high-speed scenarios.  
 
-## Communication Method
-- UART uses a point-to-point communication method, allowing bidirectional serial communication between two devices.
+SPI, offering high-speed full-duplex communication (10 Mbps to 20 Mbps), excels in scenarios involving multiple devices under the control of a single master, ensuring efficient data transfer. An example of SPI usage is in memory chips, where the microcontroller acts as the master device controlling multiple memory chips for data storage. Yet, its increased hardware complexity, requiring four pins and potentially intricate circuitry, might pose challenges in design and implementation.  
 
+On the other hand, I2C's flexibility, supporting multi-master operation and accommodating various device classes, makes it versatile for consumer electronics and peripheral devices. For example, I2C is commonly employed in temperature sensors, allowing multiple sensors to be connected to a single microcontroller for temperature monitoring. However, its maximum data rates (100 Kbps, 400 Kbps, and 3.4 Mbps) might not meet the demands of high-speed applications, limiting its suitability in certain contexts. 
 ![UART Communication diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/UART_Communication.png)
 
 _Figure 5: UART Communication [6]._
-
-- SPI is also a synchronous serial communication protocol, SPI is also a synchronous serial communication protocol, typically involving a master-slave configuration with one master device controlling multiple slave devices.
 
 ![SPI Communication Diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/SPI_Communication.png)
 
@@ -90,31 +89,6 @@ _Figure 6: SPI Communication [6]._
 ![I2C Communication Diagram](https://github.com/JerryIchido/115DA_PicDump/blob/951abda32477b75ce5489df1ff47caadfe739136/i2C_Communication.png)
 
 _Figure 7: I2C Communication [6]._
-
-
-## Number of Pins
-- UART: Typically requires two pins for communication. One for transmitting (TX) and one for receiving (RX).
-- SPI: Typically requires four pins for communication. One for data input (MISO), one for data output (MOSI), one for a serial clock (SCLK), and one for chip select (NSS/CS).
-- I2C: Typically requires two pins for communication. One for data (SDA) and one for clock signal (SCL).
-
-
-## Data Speed
-- UART: operates in the range of about 230 Kbps to 460 Kbps.
-- SPI: operates in the range of about 10 Mbps to 20 Mbps.
-- I2C: supports 100 Kbps, 400 Kbps, and 3.4 Mbps. 
-The difference in speed between UART, SPI, and I2C comes from variations in their underlying communication methods, hardware requirements, and signaling protocols. While UART prioritized simplicity, SPI emphasizes high-speed full-duplex communication, and I2C focuses on multi-device flexibility, resulting in distinct speed characteristics for each protocol.  
-
-
-## Hardware Complexity
-- UART: Requires minimal hardware, making it straightforward to implement in both hardware and software.
-- SPI: Requires more hardware, such as additional pins and potentially more complex circuitry, especially when there are multiple slave devices.
-- I2C: Requires less hardware compared to SPI, because it only uses two pins for communication and supports multi-master operation.
-
-
-## Applications
-- UART: Typically used in applications where simplicity and low-cost communication are prioritized, such as serial communication between microcontrollers and peripheral devices.
-- SPI: Typically used high-speed communication between multiple devices on the same master device. Such as sensors, data converters, and memory chips.
-- I2C: Typically used in consumer electronics, computer peripherals, and external storage devices because it supports various device classes. 
 
 
 # Conclusion
