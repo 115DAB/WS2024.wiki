@@ -110,6 +110,7 @@ The nonlinear element’s ability to amplify small errors (small deviations in p
 
 Studies of the NPLL architecture’s performance in [9] compares the NPLL and PLL ability to achieve locking under certain system disturbances. One test sets the output frequency at 195000×2π195000×2π radians per second, with no phase shift in the input signal . The input includes a sinusoidal noise component and additional phase noise. Using these parameters, the study conducts numerical simulations for both the NPLL and standard PLL, focusing on the time histories of the frequency-phase error. A graphical representation of these results is shown in Fig. [] and reveals that the NPLL achieves phase-locking much faster than the PLL. Overall, the inclusion of the nonlinear element and the low pass filter in the NPLL design significantly enhances its performance in terms of acquisition range and locking speed by improving sensitivity to signal discrepancies and stabilizing the loop’s response to fluctuating input conditions [9]. 
 
+**Word Count (before extensions): 1107**
 
 # VI. References
 
