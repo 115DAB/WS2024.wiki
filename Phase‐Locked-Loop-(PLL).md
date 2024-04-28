@@ -102,13 +102,32 @@ Figure 8: Phase-Locked Receiver [8]
 
 # VI. Alternate PLL Structures: the Novel Phase-Locked Loop (NPLL)
 
-An alternate structure of PLL circuits has been proposed which has a larger acquisition range and faster locking speeds or the time it takes for a phase difference between the input and output to be corrected. This PLL, referred to as the Novel Phase-Locked Loop (NPLL), includes a nonlinear component and low pass filter in the loop. A block diagram of the NPLL is shown in Fig. []. The nonlinear element is placed after the loop filter and before the new low pass filter. A graph of the frequency response of the non-linear element is shown in Fig. []. A low pass filter must be placed after the nonlinear element since the nonlinear element can be quite noisy. The low pass filter is a simple first-order filter [9].
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/c81896a5-5065-41a1-a07b-439a3e37ae9d>
+<p align="center">
+Figure 9: NPLL Structure [9]
+</p>
+
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/c81896a5-5065-41a1-a07b-439a3e37ae9d>
+<p align="center">
+Figure 10: Frequency of non-linear element of NPLL [9]
+</p>
+
+An alternate structure of PLL circuits has been proposed which has a larger acquisition range and faster locking speeds or the time it takes for a phase difference between the input and output to be corrected. This PLL, referred to as the Novel Phase-Locked Loop (NPLL), includes a nonlinear component and low pass filter in the loop. A block diagram of the NPLL is shown in Fig. 9. The nonlinear element is placed after the loop filter and before the new low pass filter. A graph of the frequency response of the non-linear element is shown in Fig. 10. A low pass filter must be placed after the nonlinear element since the nonlinear element can be quite noisy. The low pass filter is a simple first-order filter [9].
+
 
 The nonlinear element in the NPLL plays a critical role in expanding the acquisition range, or the range of frequency differences between the input signal and the PLL's VCO within which the PLL can successfully lock onto the input signal. By design, nonlinear elements can provide a large gain at small signal amplitudes. This characteristic is particularly advantageous because it allows the NPLL to amplify and respond to very small phase and frequency differences between the input signal and the VCO output. This heightened sensitivity enables the NPLL to lock onto signals that are further away in frequency from the VCO's current setting, where a standard PLL might fail to detect or lock to the input signal due to insufficient sensitivity.The nonlinear dynamics introduced by the nonlinear element enable the NPLL to respond more effectively across a wider range of input conditions. This adaptability ensures that the PLL can handle a variety of signal conditions, such as different frequency ranges and noise levels, which typically challenge standard PLL designs [9].
 
 The nonlinear element’s ability to amplify small errors (small deviations in phase or frequency between the input signal and the VCO output) means that even minimal discrepancies can be corrected quickly. This rapid response to error correction significantly reduces the time it takes for the PLL to achieve lock, leading to faster locking speeds. The low pass filter, positioned after the nonlinear element, plays a crucial role in maintaining the stability and performance of the NPLL by filtering out high-frequency noise that could otherwise destabilize the loop. By effectively smoothing the control signals within the loop, the low pass filter ensures that the VCO receives cleaner, more stable inputs, thus allowing quicker convergence to a locked state without being affected by potentially disruptive noise components.The combination of the nonlinear element and the low pass filter optimizes the overall loop dynamics. The nonlinear element enhances the loop's responsiveness by increasing gain at critical points, while the low pass filter stabilizes the response by eliminating undesirable high-frequency components. This balanced approach not only speeds up the locking process but also ensures that the lock is robust and stable [9].
 
-Studies of the NPLL architecture’s performance in [9] compares the NPLL and PLL ability to achieve locking under certain system disturbances. One test sets the output frequency at 195000×2π195000×2π radians per second, with no phase shift in the input signal . The input includes a sinusoidal noise component and additional phase noise. Using these parameters, the study conducts numerical simulations for both the NPLL and standard PLL, focusing on the time histories of the frequency-phase error. A graphical representation of these results is shown in Fig. [] and reveals that the NPLL achieves phase-locking much faster than the PLL. Overall, the inclusion of the nonlinear element and the low pass filter in the NPLL design significantly enhances its performance in terms of acquisition range and locking speed by improving sensitivity to signal discrepancies and stabilizing the loop’s response to fluctuating input conditions [9]. 
+<p align="center">
+<img src = https://github.com/115DAB/WS2024/assets/42786467/c81896a5-5065-41a1-a07b-439a3e37ae9d>
+<p align="center">
+Figure 11: Graphical representation of NPLL's performance against PLL's performance in phase locking [9]
+</p>
+
+Studies of the NPLL architecture’s performance in [9] compares the NPLL and PLL ability to achieve locking under certain system disturbances. One test sets the output frequency at 195000×2π195000×2π radians per second, with no phase shift in the input signal . The input includes a sinusoidal noise component and additional phase noise. Using these parameters, the study conducts numerical simulations for both the NPLL and standard PLL, focusing on the time histories of the frequency-phase error. A graphical representation of these results is shown in Fig. 11 and reveals that the NPLL achieves phase-locking much faster than the PLL. Overall, the inclusion of the nonlinear element and the low pass filter in the NPLL design significantly enhances its performance in terms of acquisition range and locking speed by improving sensitivity to signal discrepancies and stabilizing the loop’s response to fluctuating input conditions [9]. 
 
 **Word Count (before extensions): 1107**
 
