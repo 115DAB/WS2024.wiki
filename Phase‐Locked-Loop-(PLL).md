@@ -100,7 +100,10 @@ The Doppler effect causes the frequency of waves to shift based on relative moti
 Figure 8: Phase-Locked Receiver [8]
 </p>
 
-# V. References
+# VI. Alternate PLL Structures: the Novel Phase-Locked Loop (NPLL)
+
+
+# VI. References
 
 [1] I. Collins, "Phase-Locked Loop (PLL) Fundamentals," *Analog Dialogue*, vol. 52, July 2018. [Online]. Available: https://www.analog.com/media/en/analog-dialogue/volume-52/number-3/phase-locked-loop-pll-fundamentals.pdf
 
