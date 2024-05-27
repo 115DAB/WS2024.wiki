@@ -38,3 +38,12 @@ On the consumer end, these systems consist of power delivery and storage circuit
 
 
 Final word count: 1278
+
+# References
+[1] C. Rahmann and R. Alvarez, “The role of smart grids in the low carbon emission problem.” Springer Link, Jan. 31 2022. [Accessed Feb. 18, 2024]
+[2] “Smart Grid,” Wikipedia, https://en.wikipedia.org/wiki/Smart_grid [Accessed Feb. 18, 2024]. 
+[3] J. A. Hassan and B. H. Jasim, “Design and implementation of internet of things-based Electrical Monitoring System,” Bulletin of Electrical Engineering and Informatics, Oct. 27 2021. [Accessed Feb. 18, 2024]. 
+[4] E. Miller, D. Abbasi, “Smart Grid Overview,” Trilliant Inc. and Mission Point Capital Partner. [Accessed March 17, 2024].
+[5] N., Gayathri & V V, Vineeth & Radhika, N, “A Novel Approach in Demand Side Management for Smart Home,” Procedia Technology. Volume 21, 2015, Pages 526-532. [Accessed March 17, 2024]
+[6] Fadi Al-Turjman and Mohammad Abujubbeh, “IOT-enabled Smart Grid via SM: An overview,” Future Generation Computer Systems, Volume 96, 2019, Pages 579-590. [Accessed Feb. 18, 2024]
+
